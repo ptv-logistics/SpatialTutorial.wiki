@@ -11,7 +11,7 @@ The samples use PTV xServer internet. You can get a trial access [here](http://x
 
 ###Step1: Use Leaflet with PTV xServers
 
-I'm using [Leaflet](http://leaflet.cloudmade.com/) as library for my interactive map. Leaflet allows to add an arbitrary "tile provider". A tile provider is a web service which delivers images like these http://xmap-eu-n-test.cloud.ptvgroup.com/WMS/GetTile/xmap-ajaxbg/2117/1391/12.png Leaflet loads these tiles and "stitches" the map from these tiles. If the user pans the map, only the new tiles have to be loaded, which makes this approach efficent. A tile is the combination of x/y/z, where z is the level and x,y the position of the tile within this level, you can find a good detailed explanation here http://msdn.microsoft.com/en-us/library/bb259689.aspx
+I'm using [Leaflet](http://leaflet.cloudmade.com/) as library for my interactive map. Leaflet allows to add an arbitrary "tile provider". A tile provider is a web service which delivers images like these http://xmap-eu-n-test.cloud.ptvgroup.com/WMS/GetTile/xmap-ajaxbg/2117/1391/12.png. Leaflet loads these tiles and "stitches" the map from these tiles. If the user pans the map, only the new tiles have to be loaded, which makes this approach efficent. A tile is the combination of x/y/z, where z is the level and x,y the position of the tile within this level, you can find a good detailed explanation here http://msdn.microsoft.com/en-us/library/bb259689.aspx.
 
 http://80.146.239.139/SpatialTutorial/01-XMapLeaflet.html
 
