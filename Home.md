@@ -1,6 +1,6 @@
 ###What the tutorial shows
 
-The tutorial shows how to build a web-based map application with JavaScript. The data is stored in a Spatial-Relational database, i'm using SQL-Server Spatial and/or SpatialLite. The backend for the JavaScript frontend is implemented in ASP.NET. For the map/route/locate functions, i'm using PTV xServer internet. The result will be some interactive maps like these.
+The tutorial shows how to build a web-based map application with JavaScript to visualize, analyze and manipulate spatial data. Unlike many "pushpin-demos" found on the web, this tutorial shows how to work with large amount of spatial data. The data is stored in a Spatial-Relational database, i'm using SQL-Server Spatial and/or SpatialLite. The backend for the JavaScript frontend is implemented in ASP.NET. For the map/route/locate functions, i'm using PTV xServer internet. The result will be some interactive maps like these.
 
 * http://80.146.239.139/VectorTest/LeafletSpatial.html
 * http://80.146.239.139/coveragedemo/
