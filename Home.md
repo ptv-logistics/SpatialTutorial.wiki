@@ -29,8 +29,8 @@ http://80.146.239.139/SpatialTutorial/DynamicTilesHandler.ashx?x=1&y=2&z=3.
 
 [The code-behind for the ASP.NET handler](https://github.com/oliverheilig/SpatialTutorial/blob/master/DynamicTilesHandler.ashx.cs)
 
+At leaflet we can add an additional TileLayer using our own handler:
     // add dymamic tile layer
-
     var myTileLayer = new L.TileLayer('DynamicTilesHandler.ashx?x={x}&y={y}&z={z}', {
 	 maxZoom: 20, minZoom: 0, zIndex: 100}).addTo(map);
 
