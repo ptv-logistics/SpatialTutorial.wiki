@@ -7,7 +7,7 @@ The tutorial shows how to build a web-based map application with JavaScript to v
 
 ###Prerequisites
 
-The samples use PTV xServer internet. You can get a trial access [here](http://xserver.ptvgroup.com/en-uk/products/ptv-xserver-internet/test/). To build the tutorial you need Visual Studio or the free [Visual Studio Express 2013 for Web](http://www.asp.net/vwd).
+The samples use PTV xServer internet. You can get a trial access [here](http://xserver.ptvgroup.com/en-uk/products/ptv-xserver-internet/test/). To build the tutorial, you need Visual Studio or the free [Visual Studio Express 2013 for Web](http://www.asp.net/vwd).
 
 ###Step1: Use Leaflet with PTV xServers
 
