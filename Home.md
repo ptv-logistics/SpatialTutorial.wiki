@@ -23,7 +23,7 @@ http://80.146.239.139/SpatialTutorial/01-XMapLeaflet.html
 
 ###Step2: A dynamic tile provider in ASP.NET
 
-The basic technique to visualize our own data is the implementation of a "dynamic tile provider". This means we implement our own web service which renders images. I'm using ASP.NET here, but the same practice can also be applied to Java or JavaScript (via node). [Here](http://build-failed.blogspot.de/2014/01/generating-server-side-tile-maps-with.html) is a tutorial for node.
+The basic technique to visualize our own data is to impelement a "dynamic tile provider". This means we build our own web service which renders images. I'm using ASP.NET here, but the same practice can also be applied to Java or JavaScript (via node). [Here](http://build-failed.blogspot.de/2014/01/generating-server-side-tile-maps-with.html) is a tutorial for node.
 http://80.146.239.139/SpatialTutorial/DynamicTilesHandler.ashx?x=34300&y=22505&z=16
 
 http://80.146.239.139/SpatialTutorial/02-DynamicTileProvider.html
