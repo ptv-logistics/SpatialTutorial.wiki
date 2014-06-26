@@ -11,7 +11,7 @@ The samples use PTV xServer internet. You can get a trial access [here](http://x
 
 ###Step1: Use Leaflet with PTV xServers
 
-I'm using [Leaflet](http://leaflet.cloudmade.com/) as library for my interactive map. Leaflet allows to add an arbitrary "tile provider" as base map. A tile provider is a web service which delivers images with size 256x256 like these http://xmap-eu-n-test.cloud.ptvgroup.com/WMS/GetTile/xmap-ajaxbg/2117/1391/12.png. Leaflet loads the tiles and "stitches" the map from the images. If the user pans the map, only the new tiles have to be loaded, which makes this approach efficent. A tile is the combination of x/y/z, where z is the level and x,y the position of the tile within this level, you can find a good detailed explanation here http://msdn.microsoft.com/en-us/library/bb259689.aspx. 
+I'm using [Leaflet](http://leaflet.cloudmade.com/) as library for my interactive map. Leaflet allows to add an arbitrary "tile provider" as base map. A tile provider is a web service that delivers images with size 256x256 like these http://xmap-eu-n-test.cloud.ptvgroup.com/WMS/GetTile/xmap-ajaxbg/2117/1391/12.png. Leaflet loads the tiles and "stitches" the map from the images. If the user pans the map, only the new tiles have to be loaded, which makes this approach efficent. A tile is the combination of x/y/z, where z is the level and x,y the position of the tile within this level, you can find a good detailed explanation here http://msdn.microsoft.com/en-us/library/bb259689.aspx. 
 
 When using PTV xMapServer as tiled map, there's the restriction that only the background-part (terrain, roads) are rendered as tiles. The foreground-part (smybols and labels) has to be rendered as a single image for the whole map viewport. To support this in Leaflet, i've built Leaflet-Plugin https://github.com/oliverheilig/Leaflet.NonTiledLayer. 
 
@@ -22,7 +22,7 @@ http://80.146.239.139/SpatialTutorial/01-XMapLeaflet.html
 
 ###Step2: A dynamic tile provider in ASP.NET
 
-The basic technique to visualize our own data is to impelement a "dynamic tile provider". This means we build our own web service which renders images. I'm using ASP.NET here, but the same practice can also be applied to Java or JavaScript (via node). [Here](http://build-failed.blogspot.de/2014/01/generating-server-side-tile-maps-with.html) is a tutorial for node.
+The basic technique to visualize our own data is to impelement a "dynamic tile provider". This means we build our own web service that renders images. I'm using ASP.NET here, but the same practice can also be applied to Java or JavaScript (via node). [Here](http://build-failed.blogspot.de/2014/01/generating-server-side-tile-maps-with.html) is a tutorial for node.
 
 Our first tile provider does nothing else but to render an image with the tile key as text, like 
 http://80.146.239.139/SpatialTutorial/DynamicTilesHandler.ashx?x=1&y=2&z=3. 
