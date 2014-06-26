@@ -1,13 +1,13 @@
 ###What the tutorial shows
 
-The tutorial shows how to build a web-based map application with JavaScript. The data is stored in a Spatial-Relational database, i'm using SQL-Server Spatial and/or SpatialLite. The backend for the JavaScript frontend is implemented in ASP.NET. The result will be some interactive maps like these.
+The tutorial shows how to build a web-based map application with JavaScript. The data is stored in a Spatial-Relational database, i'm using SQL-Server Spatial and/or SpatialLite. The backend for the JavaScript frontend is implemented in ASP.NET. For the map/route/locate functions, i'm using PTV xServer internet. The result will be some interactive maps like these.
 
 * http://80.146.239.139/VectorTest/LeafletSpatial.html
 * http://80.146.239.139/coveragedemo/
 
 ###Prerequisites
 
-The samples uses PTV xServer internet. You can get a trial access [here](http://xserver.ptvgroup.com/en-uk/products/ptv-xserver-internet/test/)
+The samples use PTV xServer internet. You can get a trial access [here](http://xserver.ptvgroup.com/en-uk/products/ptv-xserver-internet/test/)
 
 ###Step1: Use Leaflet with PTV xServers
 
