@@ -9,7 +9,7 @@ The tutorial shows how to build a web-based map application with JavaScript to v
 
 You can download the source code at the [repository page](https://github.com/oliverheilig/SpatialTutorial). The samples use PTV xServer internet. You can get a trial access [here](http://xserver.ptvgroup.com/en-uk/products/ptv-xserver-internet/test/). To build the tutorial, you need Microsoft Visual Studio or the free [Visual Studio Express 2013 for Web](http://www.asp.net/vwd).
 
-###Step1: Use Leaflet with PTV xServers
+###Step 1: Use Leaflet with PTV xServers
 
 I'm using [Leaflet](http://leaflet.cloudmade.com/) as library for my interactive map. Leaflet allows to add an arbitrary "tile provider" as base map. A tile provider is a web service that delivers images with size 256x256 like these http://xmap-eu-n-test.cloud.ptvgroup.com/WMS/GetTile/xmap-ajaxbg/2117/1391/12.png. Leaflet loads the tiles and "stitches" the map from the images. If the user pans the map, only the new tiles have to be loaded, which makes this approach efficent. A tile is the combination of x/y/z, where z is the level and x,y the position of the tile within this level, you can find a good detailed explanation here http://msdn.microsoft.com/en-us/library/bb259689.aspx. 
 
@@ -20,7 +20,7 @@ When using PTV xMapServer as tiled map, there's the restriction that only the ba
 The result:
 http://80.146.239.139/SpatialTutorial/01-XMapLeaflet.html
 
-###Step2: A dynamic tile provider in ASP.NET
+###Step 2: A dynamic tile provider in ASP.NET
 
 The basic technique to visualize our own data is to impelement a "dynamic tile provider". This means we build our own web service that renders images. I'm using ASP.NET here, but the same practice can also be applied to Java or JavaScript (via node). [Here](http://build-failed.blogspot.de/2014/01/generating-server-side-tile-maps-with.html) is a tutorial for node.
 
@@ -38,7 +38,7 @@ At leaflet we can add an additional TileLayer using our own handler:
 The result: 
 http://80.146.239.139/SpatialTutorial/02-DynamicTileProvider.html
 
-###Step4: Tiles and Geography
+###Step 3: Tiles and Geography
 
 For this section, you'll need some understanding of the mercator projection used by nearly all web maps. Most geospatial data sets you'll find these days are defined by latitude/longitude values, referring to the [World Geodetic Sytstem (WGS84)](http://en.wikipedia.org/wiki/World_Geodetic_System). To display this data on a map (i.e. screen), you'll have to perform a map projection. Even if you paint the latitude/longitude values directly as x/y coordinates on the screen, you implicitly do a special projection, the [Equirectangular Orojection](http://en.wikipedia.org/wiki/Equirectangular_projection). 
 
@@ -46,7 +46,7 @@ The projection used by today's web maps (and the tiling system used here) is the
 
 (ToDo) explain http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 
-###Step5: Tiles and Labels
+###Step 4: Tiles and Labels
 
 (ToDo) explain http://80.146.239.139/SpatialTutorial/04-TilesAndLabels.html
 
