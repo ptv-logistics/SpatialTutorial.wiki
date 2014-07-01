@@ -60,6 +60,9 @@ We need two basic transformations for this:
 For these transformations i made a tools class
 https://github.com/oliverheilig/SpatialTutorial/blob/master/TransformTools.cs
 
+The rendering gets the wgs bounds and renders the lines with integral coordinates
+https://github.com/oliverheilig/SpatialTutorial/blob/master/03-TilesAndGeographyHandler.ashx.cs
+
 (ToDo) explain http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 
 ###Step 4: Tiles and Labels
