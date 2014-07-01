@@ -44,7 +44,7 @@ For this section, you'll need some understanding of the mercator projection used
 
 The projection used by today's web maps (and by the tiling system used here) is the [Mercator Projection](http://en.wikipedia.org/wiki/Mercator_projection). (In fact it is some sloppy kind of "Spherical Mercator", but that doesn't matter for us). In contrast to the direct lat/lon-projection, the mercator projection is conformal, which means it preserves shapes and angles, and that makes it a very appropriate projection for aerial imagery or navigation systems. One disadvantage is the distortion of sizes away from the mercator, which makes Greenland appear as big as Africa, while Africa is in fact 5 times larger than Greenland.
 
-In this step we write a tile provider that renders all latitude and longitude lines that are contained in a tile.
+In this step we write a tile provider that renders all latitude and longitude lines that are contained within a tile.
 
 http://80.146.239.139/SpatialTutorial/03-TilesAndGeographyHandler.ashx?x=33&y=23&z=6
 
@@ -66,7 +66,7 @@ with the functions
     public static Rect TileToWgs(uint x, uint y, uint z)
     public static Point WgsToTile(uint x, uint y, uint z, Point wgsPoint)
 
-The rendering gets the wgs bounds and renders the lines with integral latitudes and longiudes withing these bounds.
+The rendering handler calculates the wgs bounds and renders the lines with integral latitudes and longiudes that are within these bounds.
 
 https://github.com/oliverheilig/SpatialTutorial/blob/master/03-TilesAndGeographyHandler.ashx.cs
 
