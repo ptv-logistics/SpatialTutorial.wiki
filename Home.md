@@ -60,6 +60,9 @@ We need two basic transformations for this:
 For these transformations i made a tools class
 https://github.com/oliverheilig/SpatialTutorial/blob/master/TransformTools.cs
 
+    public static Rect TileToWgs(uint x, uint y, uint z)
+    public static Point WgsToTile(uint x, uint y, uint z, Point wgsPoint)
+
 The rendering gets the wgs bounds and renders the lines with integral coordinates
 https://github.com/oliverheilig/SpatialTutorial/blob/master/03-TilesAndGeographyHandler.ashx.cs
 
