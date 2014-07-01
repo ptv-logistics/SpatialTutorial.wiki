@@ -7,7 +7,7 @@ The tutorial shows how to build a web-based map application with JavaScript to v
 
 ###Prerequisites
 
-You can download the source code at the [repository page](https://github.com/oliverheilig/SpatialTutorial). The samples use PTV xServer internet. You can get a trial access [here](http://xserver.ptvgroup.com/en-uk/products/ptv-xserver-internet/test/). To build the tutorial, you need Visual Studio or the free [Visual Studio Express 2013 for Web](http://www.asp.net/vwd).
+You can download the source code at the [repository page](https://github.com/oliverheilig/SpatialTutorial). The samples use PTV xServer internet. You can get a trial access [here](http://xserver.ptvgroup.com/en-uk/products/ptv-xserver-internet/test/). To build the tutorial, you need Microsoft Visual Studio or the free [Visual Studio Express 2013 for Web](http://www.asp.net/vwd).
 
 ###Step1: Use Leaflet with PTV xServers
 
@@ -40,11 +40,12 @@ http://80.146.239.139/SpatialTutorial/02-DynamicTileProvider.html
 
 ###Step4: Tiles and Geography
 
-<ToDo> explain http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
+To uderstand this section, you'll need some understanding about the mercator projection used for nearly all web maps. Most geospatial data sets you'll find these days are defined by latitude/longitude values, referring to the World Geodetic Sytstem (WGS84). To display this data on a map (i.e. screen), you'll have to make a map projection. Even if you paint the latitude/longitude values directly as x/y coordinates on the screen, you implicitly do a [equirectangular projection](http://en.wikipedia.org/wiki/Equirectangular_projection).
+(ToDo) explain http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 
 ###Step5: Tiles and Labels
 
-<ToDo> explain http://80.146.239.139/SpatialTutorial/04-TilesAndLabels.html
+(ToDo) explain http://80.146.239.139/SpatialTutorial/04-TilesAndLabels.html
 
 ###Step5: Fill the tiles with our data
 
