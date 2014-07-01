@@ -38,8 +38,16 @@ At leaflet we can add an additional TileLayer using our own handler:
 The result: 
 http://80.146.239.139/SpatialTutorial/02-DynamicTileProvider.html
 
-###Step3: Fill the tiles with our data
+###Step4: Tiles and Geography
 
-###Step4: Add click-interaction
+<ToDo> explain http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 
-###Step5-xxx: Advanced rendering, interaction, analysis
+###Step5: Tiles and Labels
+
+<ToDo> explain http://80.146.239.139/SpatialTutorial/04-TilesAndLabels.html
+
+###Step5: Fill the tiles with our data
+
+###Step6: Add click-interaction
+
+###Step7-xxx: Advanced rendering, interaction, analysis
