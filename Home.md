@@ -44,6 +44,10 @@ For this section, you'll need some understanding of the mercator projection used
 
 The projection used by today's web maps (and by the tiling system used here) is the [Mercator Projection](http://en.wikipedia.org/wiki/Mercator_projection). (In fact it is some sloppy kind of "Spherical Mercator", but that doesn't matter for us). In contrast to the direct lat/lon-projection, the mercator projection is conformal, which means it preserves shapes and angles, and that makes it a very appropriate projection for aerial imagery or navigation systems. One disadvantage is the distortion of sizes away from the mercator, which makes Greenland appear as big as Africa, while Africa is in fact 5 times larger than Greenland.
 
+In this step we write a tile provider that renders the Latitude/Longitudes grid.
+
+http://80.146.239.139/SpatialTutorial/03-TilesAndGeographyHandler.ashx?x=33&y=23&z=6
+
 The usual tile rendering steps are as follows:
 * Get the latitude/longitude bounds for the tile key
 * Loop through all elements within these bounds
