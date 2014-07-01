@@ -66,7 +66,7 @@ with the functions
     public static Rect TileToWgs(uint x, uint y, uint z)
     public static Point WgsToTile(uint x, uint y, uint z, Point wgsPoint)
 
-The rendering gets the wgs bounds and renders the lines with integral coordinates
+The rendering gets the wgs bounds and renders the lines with integral latitudes and longiudes withing these bounds.
 
 https://github.com/oliverheilig/SpatialTutorial/blob/master/03-TilesAndGeographyHandler.ashx.cs
 
