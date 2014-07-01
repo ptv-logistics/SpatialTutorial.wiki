@@ -40,7 +40,7 @@ http://80.146.239.139/SpatialTutorial/02-DynamicTileProvider.html
 
 ###Step4: Tiles and Geography
 
-To uderstand this section, you'll need some understanding about the mercator projection used for nearly all web maps. Most geospatial data sets you'll find these days are defined by latitude/longitude values, referring to the World Geodetic Sytstem (WGS84). To display this data on a map (i.e. screen), you'll have to make a map projection. Even if you paint the latitude/longitude values directly as x/y coordinates on the screen, you implicitly do a [equirectangular projection](http://en.wikipedia.org/wiki/Equirectangular_projection).
+For this section, you'll need some understanding about the mercator projection used by nearly all web maps. Most geospatial data sets you'll find these days are defined by latitude/longitude values, referring to the [http://en.wikipedia.org/wiki/World_Geodetic_System](World Geodetic Sytstem (WGS84)). To display this data on a map (i.e. screen), you'll have to make a map projection. Even if you paint the latitude/longitude values directly as x/y coordinates on the screen, you implicitly do a [equirectangular projection](http://en.wikipedia.org/wiki/Equirectangular_projection).
 (ToDo) explain http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 
 ###Step5: Tiles and Labels
