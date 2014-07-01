@@ -57,6 +57,9 @@ We need two basic transformations for this:
 * To query the elements for a tile, we have to get the mercator bounds for the tile key, and then transform it to WGS (lat/lon).
 * To display a geographic (lat/lon) coordinate on a screen/tile, we first have to project the coordinate to the mercator system, and then shift/scale it to the screen-viewport/tile.
 
+For these transformations i made a tools class
+https://github.com/oliverheilig/SpatialTutorial/blob/master/TransformTools.cs
+
 (ToDo) explain http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 
 ###Step 4: Tiles and Labels
