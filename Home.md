@@ -58,15 +58,20 @@ We need two basic transformations for this:
 * To display a geographic (lat/lon) coordinate on a screen/tile, we first have to project the coordinate to the mercator system, and then shift/scale it to the screen-viewport/tile.
 
 For these transformations i made a tools class
+
 https://github.com/oliverheilig/SpatialTutorial/blob/master/TransformTools.cs
+
+with the functions
 
     public static Rect TileToWgs(uint x, uint y, uint z)
     public static Point WgsToTile(uint x, uint y, uint z, Point wgsPoint)
 
 The rendering gets the wgs bounds and renders the lines with integral coordinates
+
 https://github.com/oliverheilig/SpatialTutorial/blob/master/03-TilesAndGeographyHandler.ashx.cs
 
 The result is a map with the latitude/longitude grid
+
 http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 
 ###Step 4: Tiles and Labels
