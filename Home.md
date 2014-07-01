@@ -51,7 +51,7 @@ http://80.146.239.139/SpatialTutorial/03-TilesAndGeographyHandler.ashx?x=33&y=23
 The usual tile rendering steps are as follows:
 * Get the latitude/longitude bounds for the tile key
 * Loop through all elements which are within these bounds
-* Transform the coordinates of the elements to screen (=tile) coordinates and render them
+* Transform the coordinates of these elements to screen (=tile) coordinates and render them
 
 We need two basic transformations for this:
 * To query the elements for a tile, we have to get the mercator bounds for the tile key, and then transform it to WGS (lat/lon).
