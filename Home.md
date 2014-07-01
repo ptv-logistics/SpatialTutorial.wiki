@@ -44,8 +44,14 @@ For this section, you'll need some understanding of the mercator projection used
 
 The projection used by today's web maps (and by the tiling system used here) is the [Mercator Projection](http://en.wikipedia.org/wiki/Mercator_projection). (In fact it is some sloppy kind of "Spherical Mercator", but that doesn't matter for us). In contrast to the direct lat/lon-projection, the mercator projection is conformal, which means it preserves shapes and angles, and that makes it a very appropriate projection for aerial imagery or navigation systems. One disadvantage is the distortion of sizes away from the mercator, which makes Greenland appear as big as Africa, while Africa is in fact 5 times larger than Greenland.
 
-To display a geographic (lat/lon) coordinate on a map-viewport (or tile), we first have to project the coordinate to the mercator system, and then shift/scale it to the map-viewport/tile.
-If we want to get the latitude/longitude bounds, to query the points for a tile, we have to get the mercator bound for the tile key, and then transform it to WGS (lat/lon).
+The usual tile rendering steps are as follows:
+* Get the latitude/longitude bounds for the tile key
+* Loop through all elements within these bounds
+* Transform the coordinates of the elements to screen (=tile) coordinates and render them
+
+We need two basic transformations for this:
+* To query the elements for a tile, we have to get the mercator bounds for the tile key, and then transform it to WGS (lat/lon).
+* To display a geographic (lat/lon) coordinate on a screen/tile, we first have to project the coordinate to the mercator system, and then shift/scale it to the screen-viewport/tile.
 
 (ToDo) explain http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 
