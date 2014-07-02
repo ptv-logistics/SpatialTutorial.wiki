@@ -4,6 +4,7 @@ The tutorial shows how to build a web-based map application with JavaScript to v
 
 * http://80.146.239.139/VectorTest/LeafletSpatial.html
 * http://80.146.239.139/coveragedemo/
+* http://80.146.239.139/DawnPerformanceTest/dynamicstreetsInt.html 
 
 ###Prerequisites
 
