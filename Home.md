@@ -5,7 +5,7 @@ The tutorial shows how to build a web-based map application with JavaScript to v
 * [Clickable dynamic regions](http://80.146.239.139/VectorTest/LeafletSpatial.html)
 * [Clickable dynamic road segements](http://80.146.239.139/DawnPerformanceTest/dynamicstreets.html)
 * [Thematic regions with coverage calculation](http://80.146.239.139/coveragedemo/)
-* [Build regions from postal codes](http://80.146.239.139/DawnPerformanceTest/SilverMapTestPage.aspx) (needs Silverlight)
+* [Build custom regions from postal codes](http://80.146.239.139/DawnPerformanceTest/SilverMapTestPage.aspx) (needs Silverlight)
 
 ###Prerequisites
 
