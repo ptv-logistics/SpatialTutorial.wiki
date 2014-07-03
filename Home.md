@@ -7,6 +7,14 @@ The tutorial shows how to build a web-based map application with JavaScript to v
 * [Thematic regions with coverage calculation](http://80.146.239.139/coveragedemo/)
 * [Build custom regions from postal codes](http://80.146.239.139/DawnPerformanceTest/SilverMapTestPage.aspx) (needs Silverlight)
 
+The ambition for this tutorial
+
+* The map must be responsive. I don't have to wait until i get the new map image when scrolling in the map.
+* The map must be interactive. It is not just a WMS overlay image. I can click on a feature to get additional infos or change features.
+* The data can be complex and large. I cannot simply load it as (Geo)JSON to my client.
+* The spatial data is no "special" data. It is stored in the database together with my non-spatial business data. This means i can do SQL queries with joins, etc.
+* The data is dynamic. It is directly rendered out of the database. Whenever the spatial or associated business data changes, this is directly reflected when refreshing the map. There is no additional processing neccessary.
+
 ###Prerequisites
 
 You can download the source code at the [repository page](https://github.com/oliverheilig/SpatialTutorial). The samples use PTV xServer internet. You can get a trial access [here](http://xserver.ptvgroup.com/en-uk/products/ptv-xserver-internet/test/). To build the tutorial, you need Microsoft Visual Studio or the free [Visual Studio Express 2013 for Web](http://www.asp.net/vwd).
