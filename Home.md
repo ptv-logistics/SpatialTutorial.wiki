@@ -11,7 +11,7 @@ The ambition for this tutorial
 
 * **The map must be responsive.** I don't have to wait until i get the new map image when scrolling in the map.
 * **The map must be interactive.** It is not just a WMS overlay image. I can click on a feature to get additional infos or change features.
-* T**he data can be complex and large.** It cannot simply be loaded as (Geo)JSON to the client.
+* **The data can be complex and large.** It cannot simply be loaded as (Geo)JSON to the client.
 * **The spatial data is not "special" data**. It is stored in the database together with my non-spatial business data. This means i can do SQL queries with joins, etc.
 * **The data is dynamic.** It is directly rendered out of the database. Whenever the spatial or associated business data changes, this is directly reflected when refreshing the map. There is no additional processing neccessary.
 
