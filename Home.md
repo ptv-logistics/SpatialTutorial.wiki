@@ -84,7 +84,7 @@ The result is a map with the latitude/longitude grid
 
 http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 
-###Step 4: Tiles and Labels
+###Step 4: Symbols, Labels and the Tearing Problem
 
 [[images/TileBleeding.png]]
 
