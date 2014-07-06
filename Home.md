@@ -84,15 +84,17 @@ The result is a map with the latitude/longitude grid
 
 http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 
-###Step 4: Symbols, Labels and the Tearing Problem
-
-    graphics.FillEllipse(Brushes.LightGray, (int)(p1.X + p2.X) / 2 - sz, (int)p1.Y - sz, sz * 2, sz * 2);
-    graphics.DrawEllipse(pen, (int)(p1.X) - sz, (int)(p1.Y + p2.Y) / 2 - sz, sz * 2, sz * 2);
-    graphics.DrawString(string.Format("{0}°", lat), font, Brushes.Black, (int)(p1.X + p2.X) / 2, (int)p1.Y, format); 
-
-[[images/TileBleeding.png]]
+###Step 4: Symbols, Labels and the Bleeding Problem
 
 (ToDo) explain http://80.146.239.139/SpatialTutorial/04-TilesAndLabels.html
+
+Next, we render the value of the latitude and longitude a text at the center of the corresponding line.
+
+The result is an image like
+http://80.146.239.139/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=7
+
+But this raises a problem when rendering objects where the extension of the renderd object exceeds the geometry. Objects which "bleed" into a neighbouring tile have also be rendered for the neighbouring tile. This  occurs typically for symbol rendered at a location or texts/labels. It can also be an issue for line strokes with a size > 1 pixel.
+[[images/TileBleeding.png]]
 
 ###Step5: Fill the tiles with our data
 
