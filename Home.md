@@ -86,6 +86,10 @@ http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 
 ###Step 4: Symbols, Labels and the Tearing Problem
 
+    graphics.FillEllipse(Brushes.LightGray, (int)(p1.X + p2.X) / 2 - sz, (int)p1.Y - sz, sz * 2, sz * 2);
+    graphics.DrawEllipse(pen, (int)(p1.X) - sz, (int)(p1.Y + p2.Y) / 2 - sz, sz * 2, sz * 2);
+    graphics.DrawString(string.Format("{0}°", lat), font, Brushes.Black, (int)(p1.X + p2.X) / 2, (int)p1.Y, format); 
+
 [[images/TileBleeding.png]]
 
 (ToDo) explain http://80.146.239.139/SpatialTutorial/04-TilesAndLabels.html
