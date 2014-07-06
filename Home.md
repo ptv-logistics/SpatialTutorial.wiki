@@ -86,6 +86,8 @@ http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 
 ###Step 4: Tiles and Labels
 
+[[images/TileBleeding.png]]
+
 (ToDo) explain http://80.146.239.139/SpatialTutorial/04-TilesAndLabels.html
 
 ###Step5: Fill the tiles with our data
