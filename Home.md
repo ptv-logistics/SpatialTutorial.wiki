@@ -94,9 +94,13 @@ The result is an image like
 http://80.146.239.139/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=7
 
 But this raises a problem when rendering objects where the extension of the renderd object exceeds the geometry. Objects which "bleed" into a neighbouring tile have also be rendered for the neighbouring tile. This  occurs typically for symbol rendered at a location or texts/labels. It can also be an issue for line strokes with a size > 1 pixel.
+
+To get rid of this issue, we can increase our query window, so all objects outside our tile, but with visual extension into our tile "bleed" into our tile. I've added a new optional parameter bleedingPixels at the TileToWgs method.
+
+    public static Rect TileToWgs(uint x, uint y, uint z, int bleedingPixels = 0)
+
 [[images/TileBleeding.png]]
 
-To get rid of this issue, we can increase our query window, so all objects outside our tile, but with visual extension into our tile "bleed" into our tile.
 
 ###Step5: Fill the tiles with our data
 
