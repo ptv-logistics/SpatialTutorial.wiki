@@ -90,6 +90,11 @@ http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 
 Next, we render the value of the latitude and longitude a text at the center of the corresponding line.
 
+####Scaling the map objects size
+The WgsToTile method gives us coordinates with pixel reference. The DPI number for the tiling scheme is 96, so you can calculate the actual size on the display. Sometimes it is useful to increase the size of object depending on the map zoom. To achieve this, you can take the current map scale (given by the level) into account.
+
+####The Bleeding Problem
+
 The result is an image like
 http://80.146.239.139/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=7
 
@@ -98,7 +103,6 @@ But this raises a problem when rendering objects where the extension of the rend
 To get rid of this issue, we can increase our query window, so all objects outside our tile, but with visual extension into our tile "bleed" into our tile. I've added a new optional parameter bleedingPixels at the TileToWgs method.
 
     public static Rect TileToWgs(uint x, uint y, uint z, int bleedingPixels = 0)
-
 
 https://github.com/oliverheilig/SpatialTutorial/blob/master/04-TilesAndLabelsHandler.ashx.cs
 
