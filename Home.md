@@ -99,6 +99,9 @@ To get rid of this issue, we can increase our query window, so all objects outsi
 
     public static Rect TileToWgs(uint x, uint y, uint z, int bleedingPixels = 0)
 
+
+https://github.com/oliverheilig/SpatialTutorial/blob/master/04-TilesAndLabelsHandler.ashx.cs
+
 [[images/TileBleeding.png]]
 
 
