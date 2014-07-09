@@ -91,11 +91,25 @@ http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 Next, we render the value of the latitude and longitude a text at the center of the corresponding line.
 
 ####Scaling the map objects size
-The WgsToTile method gives us coordinates with pixel reference. The DPI number for the tiling scheme is 96, so you can calculate the actual size on the display. Sometimes it is useful to increase the size of object depending on the map zoom. To achieve this, you can take the current map scale (given by the level) into account. One simple method is to explicitly set a size for a range of Levels, for expample
+The WgsToTile method gives us coordinates with pixel reference. The DPI number for the tiling scheme is 96, so you can calculate the actual size on the display. Sometimes it is useful to increase the size of object depending on the map zoom. To achieve this, you can take the current map scale (given by the level) into account. One simple method is to explicitly set a size for a range of Levels, for expample we can set the width of our Latitude line depending on the Level.
 
     int strokeSize = (z > 15)? 4 : (z > 10)? 3 : (z > 5)? 2 : 1;   
 
-sets the size of the stroke in Pixels to 3 for zoom Levels between 11 and 15.
+This sets the size of the stroke in Pixels to 3 for zoom Levels between 11 and 15.
+
+a more flexible way is to build a formula:
+
+    // 1 - constant scaling - radius is always 16 pixels
+    int sz1 = 16;
+
+    // 2 - linear scaling
+    var mapSize = 256 * Math.Pow(2, z); // size of the map in mercator units
+    var scale = mapSize / 2 / Math.PI / 6378137; // pixel per mercator unit
+    int sz2 = (int)(10000 * scale); // an object with radius 10000 merctor units (=meter a equator)
+
+    // 3- logarithmics scaling: 0.25 is a scaling factor and defines how fast the object size grows when zooming in.
+    // If the factor is 0, there's no scaling (like sz1), if the factor is 1 it's linear scaling (like sz2)
+    int sz3 = (int)(64 * Math.Pow(scale, 0.25));
 
 ####The Bleeding Problem
 
