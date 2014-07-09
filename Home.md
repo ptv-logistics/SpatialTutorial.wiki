@@ -91,7 +91,11 @@ http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 Next, we render the value of the latitude and longitude a text at the center of the corresponding line.
 
 ####Scaling the map objects size
-The WgsToTile method gives us coordinates with pixel reference. The DPI number for the tiling scheme is 96, so you can calculate the actual size on the display. Sometimes it is useful to increase the size of object depending on the map zoom. To achieve this, you can take the current map scale (given by the level) into account.
+The WgsToTile method gives us coordinates with pixel reference. The DPI number for the tiling scheme is 96, so you can calculate the actual size on the display. Sometimes it is useful to increase the size of object depending on the map zoom. To achieve this, you can take the current map scale (given by the level) into account. One simple method is to explicitly set a size for a range of Levels, for expample
+
+    int strokeSize = (z > 15)? 4 : (z > 10)? 3 : (z > 5)? 2 : 1;   
+
+sets the size of the stroke in Pixels to 3 for zoom Levels between 11 and 15.
 
 ####The Bleeding Problem
 
