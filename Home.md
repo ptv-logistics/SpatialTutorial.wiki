@@ -95,7 +95,7 @@ But this raises a problem when rendering objects where the extension of the rend
 
 [[images/TileBleeding.png]]
 
-To solve this issue, we can increase our query window to include all objects that which "bleed" into our tile. I've added a new optional parameter bleedingPixels at the TileToWgs method.
+To solve this issue, we can increase our query window, to guarantee that also these objects are rendered, that are located outside our tile, but visually "bleed" into the tile. I've added a new optional parameter bleedingPixels at the TileToWgs method.
 
     public static Rect TileToWgs(uint x, uint y, uint z, int bleedingPixels = 0)
 
