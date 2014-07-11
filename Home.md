@@ -86,8 +86,6 @@ http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 
 ###Step 4: Symbols, Labels and the Bleeding Problem
 
-(ToDo) explain http://80.146.239.139/SpatialTutorial/04-TilesAndLabels.html
-
 Next, we render the value of the latitude and longitude a text at the center of the corresponding line.
 
 The result is an image like
@@ -117,7 +115,7 @@ and we get a jitter-free overlay layer.
 
 http://80.146.239.139/SpatialTutorial/04-TilesAndLabels.html
 
-###Step 5: Scale the objects
+###Step 5: Scale the objects (...in Progress...)
 
 The WgsToTile method gives us coordinates with pixel reference. The DPI number for the tiling scheme is 96, so you can calculate the actual size on the display. Sometimes it is useful to increase the size of object depending on the map zoom. To achieve this, you can take the current map scale (given by the level) into account. One simple method is to explicitly set a size for a range of Levels, for expample we can set the width of our Latitude line depending on the Level.
 
