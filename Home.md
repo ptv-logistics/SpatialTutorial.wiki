@@ -90,6 +90,25 @@ http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 
 Next, we render the value of the latitude and longitude a text at the center of the corresponding line.
 
+The result is an image like
+http://80.146.239.139/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=7
+
+But this raises a problem when rendering objects where the extension of the renderd object exceeds the geometry. Objects which "bleed" into a neighbouring tile have also be rendered for the neighbouring tile. This  occurs typically for symbol rendered at a location or texts/labels. It can also be an issue for line strokes with a size > 1 pixel.
+
+To get rid of this issue, we can increase our query window, so all objects outside our tile, but with visual extension into our tile "bleed" into our tile. I've added a new optional parameter bleedingPixels at the TileToWgs method.
+
+    public static Rect TileToWgs(uint x, uint y, uint z, int bleedingPixels = 0)
+
+Now the symbols are rendered correctly for critical tiles, like
+
+http://80.146.239.139/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=69&y=44&z=7   
+
+https://github.com/oliverheilig/SpatialTutorial/blob/master/04-TilesAndLabelsHandler.ashx.cs
+
+[[images/TileBleeding.png]]
+
+###Step 5: Scale the objects
+
 ####Scaling the map objects size
 The WgsToTile method gives us coordinates with pixel reference. The DPI number for the tiling scheme is 96, so you can calculate the actual size on the display. Sometimes it is useful to increase the size of object depending on the map zoom. To achieve this, you can take the current map scale (given by the level) into account. One simple method is to explicitly set a size for a range of Levels, for expample we can set the width of our Latitude line depending on the Level.
 
@@ -111,24 +130,9 @@ a more flexible way is to build a formula:
     // If the factor is 0, there's no scaling (like sz1), if the factor is 1 it's linear scaling (like sz2)
     int sz3 = (int)(64 * Math.Pow(scale, 0.25));
 
-####The Bleeding Problem
 
-The result is an image like
-http://80.146.239.139/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=7
+###Step6: Fill the tiles with our data
 
-But this raises a problem when rendering objects where the extension of the renderd object exceeds the geometry. Objects which "bleed" into a neighbouring tile have also be rendered for the neighbouring tile. This  occurs typically for symbol rendered at a location or texts/labels. It can also be an issue for line strokes with a size > 1 pixel.
+###Step7: Add click-interaction
 
-To get rid of this issue, we can increase our query window, so all objects outside our tile, but with visual extension into our tile "bleed" into our tile. I've added a new optional parameter bleedingPixels at the TileToWgs method.
-
-    public static Rect TileToWgs(uint x, uint y, uint z, int bleedingPixels = 0)
-
-https://github.com/oliverheilig/SpatialTutorial/blob/master/04-TilesAndLabelsHandler.ashx.cs
-
-[[images/TileBleeding.png]]
-
-
-###Step5: Fill the tiles with our data
-
-###Step6: Add click-interaction
-
-###Step7-xxx: Advanced rendering, interaction, analysis
+###Step8-xxx: Advanced rendering, interaction, analysis
