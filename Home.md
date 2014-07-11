@@ -115,7 +115,7 @@ http://80.146.239.139/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=69&y=44&z=
 
 and we get a jitter-free overlay layer. 
 
-https://github.com/oliverheilig/SpatialTutorial/blob/master/04-TilesAndLabelsHandler.ashx.cs
+http://80.146.239.139/SpatialTutorial/04-TilesAndLabels.html
 
 ###Step 5: Scale the objects
 
