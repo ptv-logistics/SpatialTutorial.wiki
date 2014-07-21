@@ -118,8 +118,6 @@ http://80.146.239.139/SpatialTutorial/04-TilesAndLabels.html
 
 ###Step 5: Scale the objects (...in Progress...)
 
-(ToDo) explain http://80.146.239.139/SpatialTutorial/05-SymbolScaling.html
-
 The WgsToTile method gives us coordinates with pixel reference. The DPI number for the tiling scheme is 96, so you can calculate the actual size on the display. Sometimes it is useful to increase the size of object depending on the map zoom. To achieve this, you can take the current map scale (given by the level) into account. One simple method is to explicitly set a size for a range of Levels, for expample we can set the width of our Latitude line depending on the Level.
 
     int strokeSize = (z > 15)? 4 : (z > 10)? 3 : (z > 5)? 2 : 1;   
@@ -142,6 +140,8 @@ a more flexible way is the "power law scaling": For a base size and a adaptive f
 
     // 3 - logarithmic scaling - the size is adapted with a base size (64) and a scaling factor (0.25)
     int sz3 = (int)(64 * Math.Pow(scale, 0.25));
+
+The result: http://80.146.239.139/SpatialTutorial/05-SymbolScaling.html
 
 ###Step6: Fill the tiles with our data
 
