@@ -14,6 +14,7 @@ The ambition for this tutorial
 * **The data can be complex and large.** It cannot simply be loaded as (Geo)JSON to the client.
 * **The spatial data is not "special" data**. It is stored in the database together with my non-spatial business data. This means i can do SQL queries with joins, etc.
 * **The data is dynamic.** It is directly rendered out of the database. Whenever the spatial or associated business data changes, this is directly reflected when refreshing the map. There is no additional processing neccessary.
+* **Min dependency** I'm not using any spatial libraries (NetTopologySuite, SharpMap or System.Data.Spatial). One reason is that i want to explain the basics and not the frameworks. Another reason is speed - many frameworks means much overhead and i have to search at what part of the framework the performance bottleneck hides. I'm using Leaflet on the JavaScript side though, because i don't want to code this by myself.
 
 ###Prerequisites
 
