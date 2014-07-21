@@ -142,6 +142,8 @@ a more flexible way is to build a formula:
 
 ###Step6: Fill the tiles with our data
 
+ToDo: explain http://80.146.239.139/SpatialTutorial/06-SpatialLiteTiles.html
+
 ###Step7: Add click-interaction
 
 ###Step8-xxx: Advanced rendering, interaction, analysis
