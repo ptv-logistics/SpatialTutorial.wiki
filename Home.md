@@ -133,15 +133,15 @@ a more flexible way is the "power law scaling": For a base size and a adaptive f
     double earthCircumfence = 2.0 * Math.PI * 6378137.0; // circumfence of earth
     var scale = mapSize / earthCircumfence; // pixel per mercator unit
 
-     // Calculate the symbol sizes with 3 different scaling modes
-     // 1 - constant scaling - radius is always 16 pixels
-     int sz1 = (int)(16 * Math.Pow(scale, 0.0));
+    // Calculate the symbol sizes with 3 different scaling modes
+    // 1 - constant scaling - radius is always 16 pixels
+    int sz1 = (int)(16 * Math.Pow(scale, 0.0));
 
-      // 2 - linear scaling - the symbol has a size of 10000 merctor units (=meter at equator, equals sz = 10000 * scale)
-      int sz2 = (int)(10000 * Math.Pow(scale, 1.0));
+     // 2 - linear scaling - the symbol has a size of 10000 merctor units (=meter at equator, equals sz = 10000 * scale)
+     int sz2 = (int)(10000 * Math.Pow(scale, 1.0));
 
-      // 2 - logarithmic scaling - the size is adapted with a base size (64) and a scaling factor (0.25)
-      int sz3 = (int)(64 * Math.Pow(scale, 0.25));
+     // 3 - logarithmic scaling - the size is adapted with a base size (64) and a scaling factor (0.25)
+     int sz3 = (int)(64 * Math.Pow(scale, 0.25));
 
 ###Step6: Fill the tiles with our data
 
