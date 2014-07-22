@@ -38,14 +38,14 @@ http://80.146.239.139/SpatialTutorial/01-XMapLeaflet.html
 The basic technique to visualize our own data is to implement a "dynamic tile provider". This means we build our own web service that renders images. I'm using ASP.NET here, but the same practice can also be applied to Java or JavaScript (via node). [Here](http://build-failed.blogspot.de/2014/01/generating-server-side-tile-maps-with.html) is a tutorial for node.
 
 Our first tile provider does nothing else but to render an image with the tile key as text, like 
-http://80.146.239.139/SpatialTutorial/DynamicTilesHandler.ashx?x=1&y=2&z=3. 
+http://80.146.239.139/SpatialTutorial/01-DynamicTilesHandler.ashx?x=1&y=2&z=3. 
 
-[The code-behind for the ASP.NET handler](https://github.com/oliverheilig/SpatialTutorial/blob/master/DynamicTilesHandler.ashx.cs)
+[The code-behind for the ASP.NET handler](https://github.com/oliverheilig/SpatialTutorial/blob/master/01-DynamicTilesHandler.ashx.cs)
 
 At leaflet we can add an additional TileLayer using our own handler:
 
     // add dymamic tile layer
-    var myTileLayer = new L.TileLayer('DynamicTilesHandler.ashx?x={x}&y={y}&z={z}', {
+    var myTileLayer = new L.TileLayer('01-DynamicTilesHandler.ashx?x={x}&y={y}&z={z}', {
 	 maxZoom: 20, minZoom: 0, zIndex: 100}).addTo(map);
 
 The result: 
