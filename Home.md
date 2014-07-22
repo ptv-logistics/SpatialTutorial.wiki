@@ -149,6 +149,10 @@ The result: http://80.146.239.139/SpatialTutorial/05-SymbolScaling.html
 
 ToDo: explain http://80.146.239.139/SpatialTutorial/06-SpatialLiteTiles.html
 
+###Step7: Join with business data and create thematic maps
+
+ToDo: explain http://80.146.239.139/SpatialTutorial/06-SpatialLiteTiles.html
+
 ###Step7: Add click-interaction
 
 ###Step8-xxx: Advanced rendering, interaction, analysis
