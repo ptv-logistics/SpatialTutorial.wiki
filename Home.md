@@ -68,7 +68,7 @@ The usual tile rendering steps are as follows:
 
 We need two basic transformations for this:
 * To query the elements for a tile, we have to get the mercator bounds for the tile key, and then transform it to WGS (lat/lon).
-* To display a geographic (lat/lon) coordinate on a screen/tile, we first have to project the coordinate to the mercator system, and then shift/scale it to the screen-viewport/tile.
+* To display a geographic (lat/lon) coordinate on a screen/tile, we first have to project the coordinate to the mercator system, and then shift/scale it to the screen/tile viewport.
 
 For these transformations i made a tools class
 
@@ -89,7 +89,7 @@ http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
 
 ###Step 4: Symbols, Labels and the Bleeding Problem
 
-Next, we render the value of the latitude and longitude a text at the center of the corresponding line.
+Next, we render the value of the latitude and longitude as text at the center of the corresponding line.
 
 The result is an image like
 http://80.146.239.139/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=7
