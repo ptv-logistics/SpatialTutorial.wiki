@@ -151,13 +151,13 @@ The result: http://80.146.239.139/SpatialTutorial/05-SymbolScaling.html
 
 ###Step6: Fill the tiles with our data (...in Progress...)
 
+Now we are going to work with real-world data.
+
 For this tutorial i'm using data from [DDS Digital Data Services](http://www.ddsgeo.com/index_en.php). They provide both geographic data and the corresponding socio-economic data. But you could also use the geometries and link it to your own data. [You can download some test data here](http://www.ddsgeo.com/service/testdata.html)
 
-1. Import the shape file to your database
-2. Geo-reference your business data so it can be assigned to the geo database
+#### Prepare your data
 
-* * By id of (post code)
-* * By geocoding - PTV xLocateServer
+To visualize our data, we have to import it into our database. The de-fact standard for exchanging geographic data are Shape Files. First we have to find a way to import them into our database. In theory, it would be possible to work on shape files directly, but there are many advantages having the geo data in our database.
 
 ToDo: explain http://80.146.239.139/SpatialTutorial/06-SpatialLiteTiles.html
 
