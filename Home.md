@@ -155,6 +155,7 @@ For this tutorial i'm using data from [DDS Digital Data Services](http://www.dds
 
 1. Import the shape file to your database
 2. Geo-reference your business data so it can be assigned to the geo database
+
 * * By id of (post code)
 * * By geocoding - PTV xLocateServer
 
