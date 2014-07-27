@@ -151,6 +151,8 @@ The result: http://80.146.239.139/SpatialTutorial/05-SymbolScaling.html
 
 ###Step6: Fill the tiles with our data (...in Progress...)
 
+For this tutorial i'm using data from (DDS Digital Data Services)[http://www.ddsgeo.com/index_en.php]. They provide both geometries assigned and socioeconomic data. But you could also use the geometries and link it to your own data. (You can download some test data here)[http://www.ddsgeo.com/service/testdata.html]
+
 ToDo: explain http://80.146.239.139/SpatialTutorial/06-SpatialLiteTiles.html
 
 ###Step7: Join with business data and create thematic maps
