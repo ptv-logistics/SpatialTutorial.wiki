@@ -155,7 +155,7 @@ Now we are going to work with real-world data. For this tutorial i'm using data 
 
 #### Prepare your data
 
-To visualize our data, we have to import it into our database. The de-fact standard for exchanging geographic data are Shape Files. First we have to find a way to import them into our database. In theory, it would be possible to work on shape files directly, but there are many advantages having the geo data in our database.
+To visualize the spatial data, we have to import it into our database. The de-fact standard for exchanging geographic data are Shape Files. First we have to find a way to import them into our database. In theory, it would be possible to work on shape files directly, but there are many advantages having the geo data right in our database.
 
 ToDo: explain http://80.146.239.139/SpatialTutorial/06-SpatialLiteTiles.html
 
