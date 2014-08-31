@@ -1,4 +1,6 @@
-Now we are going to work with real-world data. A good resource for spatial data is [DDS Digital Data Services](http://www.ddsgeo.com/index_en.php). They provide both geographic data and the corresponding socio-economic data. But you could also use the geometries and link it to your own data. For the tutorial i'm using some free world countries together with population and area to create a thematic map. (http://www.ddsgeo.com/service/testdata.html).
+Now we are going to work with real-world data. For the tutorial i'm using some free [world countries](https://github.com/oliverheilig/SpatialTutorial/tree/master/ShapeImport/Data) together with population and area to create a thematic map.
+ 
+A good commercial resource for spatial data is [DDS Digital Data Services](http://www.ddsgeo.com/index_en.php). They provide both geographic data and the corresponding socio-economic data. But you could also use the geometries and link it to your own data. You can download some test data [here](http://www.ddsgeo.com/service/testdata.html).
 
 #### Prepare your data
 
