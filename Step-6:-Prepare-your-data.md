@@ -9,4 +9,4 @@ So i've written a little console application which reads the shape file and writ
 The code
 https://github.com/oliverheilig/SpatialTutorial/blob/master/ShapeImport/Program.cs
 
-Creates a db.sqlite database, which we add to our web probject.
+Creates a db.sqlite database, which we add to our web probject.https://github.com/oliverheilig/SpatialTutorial/tree/master/App_Data
