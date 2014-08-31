@@ -6,7 +6,4 @@ To visualize the spatial data, we have to import it into our database. The de-fa
 
 So i've written a little console application which reads the shape file and writes the data into SpatialLite. (ToDo: explain SpatialLite initialization). 
 
-The code
-https://github.com/oliverheilig/SpatialTutorial/blob/master/ShapeImport/Program.cs
-
-Creates a db.sqlite database, which we add to our web probject.https://github.com/oliverheilig/SpatialTutorial/tree/master/App_Data
+[The code](https://github.com/oliverheilig/SpatialTutorial/blob/master/ShapeImport/Program.cs) creates a db.sqlite database, which we [add to our web probject](https://github.com/oliverheilig/SpatialTutorial/tree/master/App_Data).
