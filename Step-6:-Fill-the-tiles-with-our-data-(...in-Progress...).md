@@ -6,14 +6,4 @@ A good commercial resource for spatial data is [DDS Digital Data Services](http:
 
 To visualize the spatial data, we have to import it into our database. The de-facto standard for exchanging geographic data are Shape Files (.shp). First we have to find a way to import them into our database. In theory, it would be possible to work on shape files directly, but there are many advantages having the geo data right in our database.
 
-So i've written a little console application which reads the shape file and writes the data into SpatialLite. (ToDo: explain SpatialLite initialization).
-
-ToDo: explain http://80.146.239.139/SpatialTutorial/06-SpatialLiteTiles.html
-
-###Step7: Join with business data and create thematic maps
-
-ToDo: explain http://80.146.239.139/SpatialTutorial/06-SpatialLiteTiles.html
-
-###Step7: Add click-interaction
-
-###Step8-xxx: Advanced rendering, interaction, analysis
+So i've written a little console application which reads the shape file and writes the data into SpatialLite. (ToDo: explain SpatialLite initialization). https://github.com/oliverheilig/SpatialTutorial/blob/master/ShapeImport/Program.cs
