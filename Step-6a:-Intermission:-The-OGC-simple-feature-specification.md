@@ -1,6 +1,6 @@
-Before we continue coding, we need to understand some terms which will be used in the following chapters. The spatial objects we use are objects defined by the OGC simple feature specification.
+Before we continue coding, we need to understand some terms which will be used in the following chapters. The spatial objects we use are objects defined by the [OGC simple feature specification](http://www.opengeospatial.org/standards/sfa). You don't have to read the document, just to understand the three basic topics:
 
-### 1. There are types geometric types
+### 1. There are basic geometric types
 Basically point, line and polygon. And compisitions of these types.
 [[images/OGCTypes.png]]
 **Note:** Polygons can not be described by a single sequence of points.
@@ -11,4 +11,5 @@ They can have islands and holes (and islands within holdes). Here are to multipo
 [[images/OGCOperations.png]]
 
 ### 2. There are binary and texual representations
+GeoJson is no OGC-standard, but quite similar to WKT
 [[images/WkbWkt.png]]
