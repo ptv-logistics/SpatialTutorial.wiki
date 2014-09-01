@@ -1,3 +1,4 @@
+Now we can build an sql string from our tile key to query all gemetries which are within the tile.
 ```C#
 // calc rect from tile key
 var queryWindow = TransformTools.TileToWgs(x, y, z);
