@@ -18,7 +18,11 @@ using (SQLiteDataReader reader = command.ExecuteReader())
         byte[] wkb = reader[1] as byte[];
 ...
 ```
-Now we need to get a graphics object from our wkb that we can draw into our graphics context.
+Now we need to get a graphics object from our wkb that we can draw into our graphics context. The tools class
+
+https://github.com/oliverheilig/SpatialTutorial/blob/master/WkbTools.cs
+
+Creates a GDI graphics object directrly from the wkb. It also does the transformatin on-the-fly, which makes it quite fast.
 
 ToDo: explain http://80.146.239.139/SpatialTutorial/06-SpatialLiteTiles.html
 
