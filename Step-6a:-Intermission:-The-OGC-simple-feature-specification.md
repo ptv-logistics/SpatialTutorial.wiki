@@ -1,7 +1,7 @@
 Before we continue coding, we need to understand some terms which will be used in the following chapters. 
 
 ### There are primitive types (point, lines, polygons)
-[[OGCTypes.png]]
+[[images/OGCTypes.png]]
 
 ### There are operations and predicates on these types (
 [[OGCOperations.png]]
