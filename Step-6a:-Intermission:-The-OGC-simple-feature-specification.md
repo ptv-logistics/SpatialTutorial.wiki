@@ -11,5 +11,5 @@ They can have islands and holes (and islands within holdes). Here are to multipo
 [[images/OGCOperations.png]]
 
 ### 2. There are binary and texual representations
-GeoJson is no OGC-standard, but quite similar to WKT
+Objects can be serializied binary (well-known-binary WKT) or textual (well-known-text WKT) GeoJson is no OGC-standard, but quite similar to WKT
 [[images/WkbWkt.png]]
