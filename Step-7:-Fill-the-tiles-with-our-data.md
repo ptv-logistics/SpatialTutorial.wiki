@@ -18,6 +18,7 @@ using (SQLiteDataReader reader = command.ExecuteReader())
         byte[] wkb = reader[1] as byte[];
 ...
 ```
+Now we need to get a graphics object from our wkb that we can draw into our graphics context.
 
 ToDo: explain http://80.146.239.139/SpatialTutorial/06-SpatialLiteTiles.html
 
