@@ -4,7 +4,7 @@ var queryWindow = TransformTools.TileToWgs(x, y, z);
 
 // build the sql
 var strSql = string.Format(CultureInfo.InvariantCulture,
-    "SELECT Id, AsBinary(Geometry) "FROM WorldGeom " +
+    "SELECT Id, AsBinary(Geometry) FROM WorldGeom " +
     "WHERE MBRIntersects(Geometry, BuildMbr({0}, {1}, {2}, {3}));",
     queryWindow.Left, queryWindow.Bottom, queryWindow.Right, queryWindow.Top);
 ```
