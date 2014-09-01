@@ -4,10 +4,11 @@ Before we continue coding, we need to understand some terms which will be used i
 Basically point, line and polygon. And compisitions of these types.
 [[images/OGCTypes.png]]
 **Note:** Polygons can not be described by a single sequence of points.
-They can have islands and holes (and islands within holdes). Here are to multipolgons: Rastatt and Baden-Baden. Rasstatt has a hole, which is filled out by Baden-Baden. But inside this hole there are some exclaves, which are holes of the Baden-Baden polygons.
+They can have islands and holes (and islands within holdes). Here are two multipolgons: Rastatt and Baden-Baden. Rasstatt has a hole, which is filled out by Baden-Baden. But inside this hole there are some enclaves of Rastatt, which are holes of the Baden-Baden polygons.
 [[images/Rastatt.png]]
 
 ### 2. There are operations and predicates on these types
+You can also check the relation between two geometries (intersects or contains).
 [[images/OGCOperations.png]]
 
 ### 2. There are binary and texual representations
