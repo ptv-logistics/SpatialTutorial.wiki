@@ -7,6 +7,15 @@ var strSql = string.Format(CultureInfo.InvariantCulture,
     "SELECT Id, AsBinary(Geometry) FROM WorldGeom " +
     "WHERE MBRIntersects(Geometry, BuildMbr({0}, {1}, {2}, {3}));",
     queryWindow.Left, queryWindow.Bottom, queryWindow.Right, queryWindow.Top);
+
+using (SQLiteCommand command = new SQLiteCommand(strSql, Global.cn))
+using (SQLiteDataReader reader = command.ExecuteReader())
+{
+    while (reader.Read())
+    {
+        int id = reader.GetInt32(0);
+        byte[] wkb = reader[1] as byte[];
+...
 ```
 
 ToDo: explain http://80.146.239.139/SpatialTutorial/06-SpatialLiteTiles.html
