@@ -1,0 +1,34 @@
+For this section, you'll need some understanding of the mercator projection used by nearly all web maps. Most geospatial data sets you'll find today are defined by latitude/longitude values, referring to the [World Geodetic Sytstem (WGS84)](http://en.wikipedia.org/wiki/World_Geodetic_System). To display this data on a map (i.e. screen), you'll have to perform a map projection. Even if you paint the latitude/longitude values directly as x/y coordinates on the screen, you implicitly do a special projection, the [plate carrée projection](http://en.wikipedia.org/wiki/Equirectangular_projection). 
+
+The projection used by today's web maps (and by the tiling system used here) is the [Mercator Projection](http://en.wikipedia.org/wiki/Mercator_projection). (In fact it is some sloppy kind of "Spherical Mercator", but that doesn't matter for us). In contrast to the direct lat/lon-projection, the mercator projection is conformal, which means it preserves shapes and angles, and that makes it a very appropriate projection for aerial imagery or navigation systems. One disadvantage is the distortion of sizes away from the mercator, which makes Greenland appear as big as Africa, while Africa is in fact 5 times larger than Greenland.
+
+In this step we write a tile provider that renders all latitude and longitude lines that are contained within a tile.
+
+http://80.146.239.139/SpatialTutorial/03-TilesAndGeographyHandler.ashx?x=33&y=23&z=6
+![Latitude Lines](http://80.146.239.139/SpatialTutorial/02-DynamicTilesHandler.ashx?x=1&y=2&z=3 "Latitude Lines")
+
+The usual tile rendering steps are as follows:
+* Get the latitude/longitude bounds for the tile key
+* Loop through all elements which are within these bounds
+* Transform the coordinates of these elements to screen (=tile) coordinates and render them
+
+We need two basic transformations for this:
+* To query the elements for a tile, we have to get the mercator bounds for the tile key, and then transform it to WGS (lat/lon).
+* To display a geographic (lat/lon) coordinate on a screen/tile, we first have to project the coordinate to the mercator system, and then shift/scale it to the screen/tile viewport.
+
+For these transformations i made a tools class
+
+https://github.com/oliverheilig/SpatialTutorial/blob/master/TransformTools.cs
+
+with the functions
+
+    public static Rect TileToWgs(uint x, uint y, uint z)
+    public static Point WgsToTile(uint x, uint y, uint z, Point wgsPoint)
+
+The rendering handler calculates the wgs bounds and renders the lines with integral latitudes and longiudes that are within these bounds.
+
+https://github.com/oliverheilig/SpatialTutorial/blob/master/03-TilesAndGeographyHandler.ashx.cs
+
+The result is a map with the latitude/longitude grid
+
+http://80.146.239.139/SpatialTutorial/03-TilesAndGeography.html
