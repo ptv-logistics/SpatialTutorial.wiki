@@ -7,7 +7,7 @@ I'm using ASP.NET for my custom imagery service, but the same practice can also 
 Our first tile provider does nothing else but to render an image with the tile key as text, like 
 http://80.146.239.139/SpatialTutorial/02-DynamicTilesHandler.ashx?x=1&y=2&z=3. 
 
-[[http://80.146.239.139/SpatialTutorial/02-DynamicTilesHandler.ashx?x=1&y=2&z=3]]
+![alt text](http://80.146.239.139/SpatialTutorial/02-DynamicTilesHandler.ashx?x=1&y=2&z=3 "Logo Title Text 1")
 
 [The code-behind for the ASP.NET handler](https://github.com/oliverheilig/SpatialTutorial/blob/master/02-DynamicTilesHandler.ashx.cs)
 
