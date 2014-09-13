@@ -36,13 +36,5 @@ fill.Dispose();
 // draw outline
 graphics.DrawPath(Pens.Black, path);
 ```
-The result is blue semi-opaaue world polygons:
+The result is blue semi-opaque world polygons:
 http://80.146.239.139/SpatialTutorial/06-SpatialLiteTiles.html
-
-###Step8: Join with business data and create thematic maps
-
-ToDo: explain http://80.146.239.139/SpatialTutorial/06-SpatialLiteTiles.html
-
-###Step9: Add click-interaction
-
-###Step10-xxx: Advanced rendering, interaction, analysis
