@@ -1,7 +1,7 @@
 Before we continue coding, we need to understand some terms which will be used in the following chapters. The spatial objects we use are objects defined by the [OGC simple feature specification](http://www.opengeospatial.org/standards/sfa). You don't have to read the document, just to understand the three basic topics:
 
-### 1. Basic geometric types
-Basically point, line and polygon. And compisitions of these types.
+### 1. Geometric types
+Basically point, line and polygon. And compositions of these types.
 [[images/OGCTypes.png]]
 **Note:** Polygons can not be described by a single sequence of points.
 They can have islands and holes (and islands within holdes). Here are two multipolgons: Rastatt and Baden-Baden. Rasstatt has a hole, which is filled out by Baden-Baden. But inside this hole there are some enclaves of Rastatt, which are holes of the Baden-Baden polygons.
