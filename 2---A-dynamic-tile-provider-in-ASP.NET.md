@@ -9,7 +9,7 @@ http://80.146.239.139/SpatialTutorial/02-DynamicTilesHandler.ashx?x=1&y=2&z=3.
 
 ![Plain Tile](http://80.146.239.139/SpatialTutorial/02-DynamicTilesHandler.ashx?x=1&y=2&z=3 "Plain Tile")
 
-[The code-behind for the ASP.NET handler](https://github.com/oliverheilig/SpatialTutorial/blob/master/02-DynamicTilesHandler.ashx.cs)
+[The code-behind for the ASP.NET handler](https://github.com/ptv-logistics/SpatialTutorial/blob/master/02-DynamicTilesHandler.ashx.cs)
 
 At leaflet we can add an additional TileLayer using our own handler:
 
