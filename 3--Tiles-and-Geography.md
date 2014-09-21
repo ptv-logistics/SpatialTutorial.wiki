@@ -19,7 +19,7 @@ We need two basic transformations for this:
 
 For these transformations i made a tools class
 
-https://github.com/oliverheilig/SpatialTutorial/blob/master/TransformTools.cs
+https://github.com/ptv-logistics/SpatialTutorial/blob/master/TransformTools.cs
 
 with the functions
 
@@ -28,7 +28,7 @@ with the functions
 
 The rendering handler calculates the wgs bounds and renders the lines with integral latitudes and longiudes that are within these bounds.
 
-https://github.com/oliverheilig/SpatialTutorial/blob/master/03-TilesAndGeographyHandler.ashx.cs
+https://github.com/ptv-logistics/SpatialTutorial/blob/master/03-TilesAndGeographyHandler.ashx.cs
 
 The result is a map with the latitude/longitude grid
 
