@@ -20,6 +20,10 @@ In the handler we build an SQL that queries the properties of the country that c
         @"WHERE Intersects(Geometry, MakePoint({0}, {1}));",
         lng, lat);
 
-From the result we build a json that can be interpreted by leaflet. The result is this: http://80.146.239.139/SpatialTutorial/08-SpatialPickingHandler.ashx?lat=49&lng=8.4
+From the result we build a GeoJSON that can be interpreted by leaflet. The result is this: http://80.146.239.139/SpatialTutorial/08-SpatialPickingHandler.ashx?lat=49&lng=8.4
+
+In Leaflet we can use this result to render the GeoJSON as polygon and display the properties in a popup.
 
 The result: http://80.146.239.139/SpatialTutorial/08-SpatialPicking.html
+
+> I don't think ```Intl.NumberFormat()``` works in any browser.
