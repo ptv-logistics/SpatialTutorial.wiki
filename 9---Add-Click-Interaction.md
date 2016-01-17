@@ -5,7 +5,7 @@ Now we want to make our map interactive, so we can click on a country to get det
     map.on('click', function onMapClick(e) {
         $.ajax({
             url: "08-SpatialPickingHandler.ashx?lat=" + e.latlng.lat + "&lng=" + e.latlng.lng,
-            type: "GET"
+            type: "GET",
             success: function (data, status, xhr) {
                 displayResult(data, e.latlng);
             }
