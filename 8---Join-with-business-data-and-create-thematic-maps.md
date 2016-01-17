@@ -1,6 +1,6 @@
 > The data from http://thematicmapping.org/downloads/world_borders.php is incomplete and has errors. Italy has a population of 5 mio!? Better get some professional data from DDS.
 
-Now we'd like to give our countries different colors, depending on the population densitiy. For this purpose we join our geometry data with the data table and divide the population by the area of the country.
+Now we'd like to give our countries different colors, depending on the population densitiy. This type of visualization is calle choropleth. For this purpose we join our geometry data with the data table and divide the population by the area of the country.
 
     // build the sql
     var strSql = string.Format(CultureInfo.InvariantCulture,
@@ -8,6 +8,23 @@ Now we'd like to give our countries different colors, depending on the populatio
         @"JOIN WorldData on WorldData.Id = WorldGeom.Id " +
         @"WHERE MBRIntersects(Geometry, BuildMbr({0}, {1}, {2}, {3}));",
         queryWindow.Left, queryWindow.Top, queryWindow.Right, queryWindow.Bottom);
+
+To determine the color, we define a Classification class
+
+    var choropleth = new Classification<double, Color>
+    {
+        MinValue = 0, // lower border for classification
+        DefaultAttribute = Color.White, // color if key hits no class
+        Values = new SortedList<double, Color> { // the classes
+            { 50, Color.Green },
+            { 100, Color.LightGreen },
+            { 250, Color.Yellow }, 
+            { 500,Color.Orange },
+            { 1000, Color.Red },
+            { 2500, Color.DarkRed },
+            { double.MaxValue, Color.Purple } 
+        }
+    };
 
 In this sample the rendering style cannot be changed from the client. But it's possible to add additional parameter to tile tiles handler that specify a stlye name or palettes.
 
