@@ -26,4 +26,4 @@ In Leaflet we can use this result to render the GeoJSON as polygon and display t
 
 The result: http://80.146.239.139/SpatialTutorial/08-SpatialPicking.html
 
-> I don't think ```Intl.NumberFormat()``` works in any browser.
+> I don't think ```Intl.NumberFormat()``` works in every browser.
