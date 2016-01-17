@@ -12,4 +12,14 @@ Now we want to make our map interactive, so we can click on a country to get det
         });
     });
 
+In the handler we build an SQL that queries the properties of the country that contains the point.
+
+    var strSql = string.Format(CultureInfo.InvariantCulture,
+        @"SELECT WorldGeom.Id, AsText(Geometry), Name, Region, Area, Pop FROM WorldGeom " +
+        @"JOIN WorldData on WorldData.Id = WorldGeom.Id " +
+        @"WHERE Intersects(Geometry, MakePoint({0}, {1}));",
+        lng, lat);
+
+From the result we build a json that can be interpreted by leaflet.
+
 The result: http://80.146.239.139/SpatialTutorial/08-SpatialPicking.html
