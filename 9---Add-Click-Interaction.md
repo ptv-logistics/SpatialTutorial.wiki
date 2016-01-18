@@ -24,6 +24,6 @@ From the result we build a GeoJSON that can be interpreted by leaflet. The resul
 
 In Leaflet we can use this result to render the GeoJSON as polygon and display the properties in a popup.
 
-The result: http://80.146.239.139/SpatialTutorial/08-SpatialPicking.html
+The result can, e.g. http://80.146.239.139/SpatialTutorial/08-SpatialPicking.html can be testet at [GeoJson Lint](http://geojsonlint.com/).
 
 > I don't think ```Intl.NumberFormat()``` works in every browser.
