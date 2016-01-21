@@ -4,7 +4,7 @@ Before we continue coding, we need to understand some terms that will be used in
 Basically point, line and polygon. And compositions of these types.
 [[images/OGCTypes.png]]
 **Note:** Polygons can not be described by a single sequence of points.
-They can have islands and holes (and islands within holes). Here are two multipolgons: Rastatt and Baden-Baden. Rasstatt has a hole, which is filled out by Baden-Baden. But inside this hole there are some enclaves of Rastatt that are holes of the Baden-Baden polygons.
+They can have islands and holes (and islands within holes). Here are two multipolgons: Rastatt and Baden-Baden. Rastatt has a hole that is filled out by Baden-Baden. But inside this hole there are some enclaves of Rastatt that are holes of the Baden-Baden polygons.
 [[images/Rastatt.png]]
 
 ### 2 Operations and predicates on these types
