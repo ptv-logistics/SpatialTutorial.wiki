@@ -8,9 +8,9 @@ http://80.146.239.139/SpatialTutorial/03-TilesAndGeographyHandler.ashx?x=33&y=23
 
 ![Latitude Lines](http://80.146.239.139/SpatialTutorial/03-TilesAndGeographyHandler.ashx?x=33&y=23&z=6 "Latitude Lines")
 
-The usual tile rendering steps are as follows:
+The typical tile rendering steps are as follows:
 * Get the latitude/longitude bounds for the tile key
-* Loop through all elements thatare within these bounds
+* Loop through all elements that are within these bounds
 * Transform the coordinates of those elements to screen (=tile) coordinates and render them
 
 We need two basic transformations for this:
