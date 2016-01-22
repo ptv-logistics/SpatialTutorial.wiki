@@ -22,7 +22,7 @@ Next, we need to get a graphics object from our wkb that we can draw into our gr
 
 https://github.com/oliverheilig/SpatialTutorial/blob/master/WkbTools.cs
 
-Creates a GDI graphics object directly from the wkb. It also does the transformatin on-the-fly, which makes it quite fast.
+Creates a GDI graphics object directly from the wkb. It also does the transformation on-the-fly, which makes it quite fast.
 
 ```C#
 // create GDI path from wkb
