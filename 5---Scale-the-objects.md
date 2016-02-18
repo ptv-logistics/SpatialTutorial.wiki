@@ -4,7 +4,7 @@ The WgsToTile method gives us coordinates with pixel reference. The DPI number f
 
 This sets the size of the stroke in Pixels to 3 for zoom Levels between 11 and 15.
 
-a more flexible way is the "power law scaling": For a base size and a adaptive factor, the objects can be scaled in a non-linear way. If the adaptive factor is 0.0, the size is constant (=pixel). If the adaptive factor is 1.0 the size is linear (=meters at equator). If it is something in between, the size grows non-liear.
+a more flexible way is the "power law scaling": For a base size and a adaptive factor, the objects can be scaled in a non-linear way. If the adaptive factor is 0.0, the size is constant (=pixel). If the adaptive factor is 1.0 the size is linear (=meters at equator). If it is something in between, the size grows non-linearly.
 
     // calculate map scale
     var mapSize = 256 * Math.Pow(2, z); // size of the map in pixel
