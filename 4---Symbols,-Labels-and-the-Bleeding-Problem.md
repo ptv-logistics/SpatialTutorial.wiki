@@ -5,7 +5,7 @@ http://80.146.239.139/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=
 
 ![Grid With Symbols](http://80.146.239.139/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=7 "Grid With Symbols")
 
-But this raises a problem when rendering objects where the extension of the renderd object exceeds the geometry. Objects which "bleed" into a neighbouring tile must also be rendered for the neighbouring tile. This  occurs typically for symbols or labels. It can also be an issue for line strokes with a size > 1 pixel.
+But this raises a problem when rendering objects where the extension of the rendered object exceeds the geometry. Objects which "bleed" into a neighbouring tile must also be rendered for the neighbouring tile. This  occurs typically for symbols or labels. It can also be an issue for line strokes with a size > 1 pixel.
 
 [[images/TileBleeding.png]]
 
