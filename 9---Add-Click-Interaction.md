@@ -14,7 +14,7 @@ map.on('click', function onMapClick(e) {
 });
 ```
 
-In the handler we build an SQL that queries the properties of the country that contains the point.
+Inside the handler we build an SQL that queries the properties of the country which contains the point.
 
 ```C#
 var query = string.Format(CultureInfo.InvariantCulture,
