@@ -3,7 +3,7 @@
 Now we'd like to give our countries different colors, depending on the population densitiy. This type of visualization is calle choropleth. For this purpose we join our geometry data with the data table and divide the population by the area of the country.
 
     // build the sql
-    var strSql = string.Format(CultureInfo.InvariantCulture,
+    var query = string.Format(CultureInfo.InvariantCulture,
         @"SELECT WorldGeom.Id, AsBinary(Geometry), Pop/Area as PopDens FROM WorldGeom " +
         @"JOIN WorldData on WorldData.Id = WorldGeom.Id " +
         @"WHERE MBRIntersects(Geometry, BuildMbr({0}, {1}, {2}, {3}));",
