@@ -4,12 +4,12 @@ Now we can build an sql string from our tile key to query all gemetries which ar
 var queryWindow = TransformTools.TileToWgs(x, y, z);
 
 // build the sql
-var strSql = string.Format(CultureInfo.InvariantCulture,
+var query = string.Format(CultureInfo.InvariantCulture,
     "SELECT Id, AsBinary(Geometry) FROM WorldGeom " +
     "WHERE MBRIntersects(Geometry, BuildMbr({0}, {1}, {2}, {3}));",
     queryWindow.Left, queryWindow.Bottom, queryWindow.Right, queryWindow.Top);
 
-using (var command = new SQLiteCommand(strSql, Global.cn))
+using (var command = new SQLiteCommand(query, Global.cn))
 using (var reader = command.ExecuteReader())
 {
     while (reader.Read())
