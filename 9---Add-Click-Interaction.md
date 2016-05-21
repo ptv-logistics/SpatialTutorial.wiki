@@ -17,7 +17,7 @@ map.on('click', function onMapClick(e) {
 In the handler we build an SQL that queries the properties of the country that contains the point.
 
 ```C#
-var strSql = string.Format(CultureInfo.InvariantCulture,
+var query = string.Format(CultureInfo.InvariantCulture,
     @"SELECT WorldGeom.Id, AsText(Geometry), Name, Region, Area, Pop FROM WorldGeom " +
     @"JOIN WorldData on WorldData.Id = WorldGeom.Id " +
     @"WHERE Intersects(Geometry, MakePoint({0}, {1}));",
