@@ -9,8 +9,8 @@ var strSql = string.Format(CultureInfo.InvariantCulture,
     "WHERE MBRIntersects(Geometry, BuildMbr({0}, {1}, {2}, {3}));",
     queryWindow.Left, queryWindow.Bottom, queryWindow.Right, queryWindow.Top);
 
-using (SQLiteCommand command = new SQLiteCommand(strSql, Global.cn))
-using (SQLiteDataReader reader = command.ExecuteReader())
+using (var command = new SQLiteCommand(strSql, Global.cn))
+using (var reader = command.ExecuteReader())
 {
     while (reader.Read())
     {
