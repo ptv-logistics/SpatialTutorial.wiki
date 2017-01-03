@@ -21,4 +21,4 @@ a more flexible way is the "power law scaling": For a base size and a adaptive f
     // 3 - logarithmic scaling - the size is adapted with a base size (64) and a scaling factor (0.25)
     int sz3 = (int)(64 * Math.Pow(scale, 0.25));
 
-The result: http://80.146.239.139/SpatialTutorial/05-SymbolScaling.html
+The result: http://176.95.37.29/SpatialTutorial/05-SymbolScaling.html
