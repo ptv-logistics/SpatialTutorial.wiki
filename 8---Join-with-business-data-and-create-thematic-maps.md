@@ -42,4 +42,4 @@ We also build a legend in HTML to display the range of classes.
 
 In this sample the rendering style cannot be changed from the client. But it's possible to add additional parameters to tile tiles handler that specify a style name or a palette that we can evaluate in our tiles handler.
 
-The result: http://80.146.239.139/SpatialTutorial/07-ThematicTiles.html
+The result: http://176.95.37.29//SpatialTutorial/07-ThematicTiles.html
