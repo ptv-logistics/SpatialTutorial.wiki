@@ -37,4 +37,4 @@ fill.Dispose();
 graphics.DrawPath(Pens.Black, path);
 ```
 The result is blue semi-opaque world polygons:
-http://80.146.239.139/SpatialTutorial/06-SpatialLiteTiles.html
+http://176.95.37.29/SpatialTutorial/06-SpatialLiteTiles.html
