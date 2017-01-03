@@ -7,4 +7,4 @@ When using PTV xMapServer as tiled map, there's the restriction that only the ba
 [A basic boilerplate code for an xMapServer map in Leaflet](https://github.com/ptv-logistics/SpatialTutorial/blob/master/01-XMapLeaflet.html)
 
 The result:
-http://80.146.239.139/SpatialTutorial/01-XMapLeaflet.html
+http://176.95.37.29/SpatialTutorial/01-XMapLeaflet.html
