@@ -1,9 +1,9 @@
 Next, we render the value of the latitude and longitude as text at the center of the corresponding line.
 
 The result is an image like
-http://80.146.239.139/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=7
+http://176.95.37.29/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=7
 
-![Grid With Symbols](http://80.146.239.139/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=7 "Grid With Symbols")
+![Grid With Symbols](http://176.95.37.29/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=7 "Grid With Symbols")
 
 But this raises a problem when rendering objects where the extension of the rendered object exceeds the geometry. Objects which "bleed" into a neighbouring tile must also be rendered for the neighbouring tile. This  occurs typically for symbols or labels. It can also be an issue for line strokes with a size > 1 pixel.
 
@@ -23,10 +23,10 @@ A symbol with size s can bleed s/2 pixel into a neighbouring tile
 
 Now the symbols are rendered correctly for critical tiles, like
 
-http://80.146.239.139/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=69&y=44&z=7  
+http://176.95.37.29/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=69&y=44&z=7  
 
-![Symbols bleeding into tile](http://80.146.239.139/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=69&y=44&z=7  "Symbols bleeding into tile")
+![Symbols bleeding into tile](http://176.95.37.29/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=69&y=44&z=7  "Symbols bleeding into tile")
 
 and we get a jitter-free overlay layer. 
 
-http://80.146.239.139/SpatialTutorial/04-TilesAndLabels.html
+http://176.95.37.29/SpatialTutorial/04-TilesAndLabels.html
