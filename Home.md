@@ -19,4 +19,4 @@ The ambition for this tutorial
 
 ###Prerequisites
 
-You can download the source code at the [repository page](https://github.com/ptv-logistics/SpatialTutorial). The samples use PTV xServer internet. You can get a trial access [here](http://xserver.ptvgroup.com/en-uk/products/ptv-xserver-internet/test/). To build the tutorial, you need Microsoft Visual Studio or the free [Visual Studio Express 2013 for Web](http://www.asp.net/vwd).
+You can download the source code at the [repository page](https://github.com/ptv-logistics/SpatialTutorial). The samples use PTV xServer internet. You can get a trial access [here](http://xserver.ptvgroup.com/en-uk/products/ptv-xserver-internet/test/). To build the tutorial, you need Microsoft Visual Studio or the free [Visual Studio Community](https://www.visualstudio.com/vs/community/).
