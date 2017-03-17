@@ -2,9 +2,46 @@ I'm using [Leaflet](http://leaflet.cloudmade.com/) as library for my interactive
 
 [[images/tiling.png]]
 
-When using PTV xMapServer as tiled map, there's the restriction that only the background-part (terrain, roads) are rendered as tiles. The foreground-part (smybols and labels) has to be rendered as a single image for the whole map viewport. To support this in Leaflet, we've built this Leaflet-Plugin: https://github.com/ptv-logistics/Leaflet.NonTiledLayer. 
+{code:javascript}
 
-[A basic boilerplate code for an xMapServer map in Leaflet](https://github.com/ptv-logistics/SpatialTutorial/blob/master/01-XMapLeaflet.html)
+The initialization of an xMapServer-2 map using a tile provider:
+L.tileLayer(
+    'https://s0{s}-xserver2-dev.cloud.ptvgroup.com/services/rest/XMap/tile/{z}/{x}/{y}' +
+    '?storedProfile={profile}&xtok={token}', {
+        profile: 'silkysand',
+        token: window.token,
+        attribution: '<a target="_blank" href="http://www.ptvgroup.com">PTV</a>, TOMTOM',
+        subdomains: '1234',
+        maxZoom: 22,
+        pane: 'tilePane'
+    }).addTo(map);
+{code}
+
+A variation uses two Leaflet layers to add the base-map. We'll use this to embed our own contend in-between later.
+{code:javascript}
+var background = L.tileLayer(
+    'https://s0{s}-xserver2-dev.cloud.ptvgroup.com/services/rest/XMap/tile/{z}/{x}/{y}' +
+    '?storedProfile={profile}&layers=background,transport&xtok={token}', {
+        profile: 'silkysand',
+        token: window.token,
+        attribution: '<a target="_blank" href="http://www.ptvgroup.com">PTV</a>, TOMTOM',
+        subdomains: '1234',
+        maxZoom: 22,
+        pane: 'tilePane'
+    });
+var foreground = L.tileLayer(
+    'https://s0{s}-xserver2-dev.cloud.ptvgroup.com/services/rest/XMap/tile/{z}/{x}/{y}' +
+    '?storedProfile={profile}&layers=labels&xtok={token}', {
+        profile: 'silkysand',
+        token: window.token,
+        attribution: '<a target="_blank" href="http://www.ptvgroup.com">PTV</a>, TOMTOM',
+        subdomains: '1234',
+        maxZoom: 22,
+        zIndex: 200,
+        pane: 'shadowPane'
+    });
+L.layerGroup([background, foreground]).addTo(map)
+{code}
 
 The result:
 http://176.95.37.29/SpatialTutorial/01-XMapLeaflet.html
