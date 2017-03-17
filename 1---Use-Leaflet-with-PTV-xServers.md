@@ -2,9 +2,8 @@ I'm using [Leaflet](http://leaflet.cloudmade.com/) as library for my interactive
 
 [[images/tiling.png]]
 
-{code:javascript}
-
 The initialization of an xMapServer-2 map using a tile provider:
+```javascript
 L.tileLayer(
     'https://s0{s}-xserver2-dev.cloud.ptvgroup.com/services/rest/XMap/tile/{z}/{x}/{y}' +
     '?storedProfile={profile}&xtok={token}', {
@@ -15,10 +14,10 @@ L.tileLayer(
         maxZoom: 22,
         pane: 'tilePane'
     }).addTo(map);
-{code}
+```
 
 A variation uses two Leaflet layers to add the base-map. We'll use this to embed our own contend in-between later.
-{code:javascript}
+```javascript
 var background = L.tileLayer(
     'https://s0{s}-xserver2-dev.cloud.ptvgroup.com/services/rest/XMap/tile/{z}/{x}/{y}' +
     '?storedProfile={profile}&layers=background,transport&xtok={token}', {
@@ -41,7 +40,7 @@ var foreground = L.tileLayer(
         pane: 'shadowPane'
     });
 L.layerGroup([background, foreground]).addTo(map)
-{code}
+```
 
 The result:
 http://176.95.37.29/SpatialTutorial/01-XMapLeaflet.html
