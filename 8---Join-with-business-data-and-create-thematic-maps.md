@@ -3,12 +3,15 @@
 Now we'd like to give our countries different colors, depending on the population densitiy. This type of visualization is called choropleth. For this purpose we join our geometry data with the data table and divide the population by the area of the country.
 
 ```C#
-// build the sql
-var query = string.Format(CultureInfo.InvariantCulture,
-    @"SELECT WorldGeom.Id, AsBinary(Geometry), Pop/Area as PopDens FROM WorldGeom " +
-    @"JOIN WorldData on WorldData.Id = WorldGeom.Id " +
-    @"WHERE MBRIntersects(Geometry, BuildMbr({0}, {1}, {2}, {3}));",
-    queryWindow.Left, queryWindow.Top, queryWindow.Right, queryWindow.Bottom);
+var query = FormattableString.Invariant(
+    $@"
+    Select WorldData.Id, AsBinary(Geometry), Pop/Area as PopDens from 
+        (SELECT * from WorldGeom
+            WHERE ROWID IN 
+                (Select rowid FROM cache_WorldGeom_Geometry WHERE
+                    mbr = FilterMbrIntersects({qw.Left}, {qw.Bottom}, {qw.Right}, {qw.Top}))) as g 
+                JOIN WorldData on WorldData.Id = g.Id
+    ");
 ```
 
 To determine the color, we define a ```Classification``` class
