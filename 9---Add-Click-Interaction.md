@@ -17,11 +17,17 @@ map.on('click', function onMapClick(e) {
 Inside the handler we build an SQL that queries the properties of the country which contains the point.
 
 ```C#
-var query = string.Format(CultureInfo.InvariantCulture,
-    @"SELECT WorldGeom.Id, AsText(Geometry), Name, Region, Area, Pop FROM WorldGeom " +
-    @"JOIN WorldData on WorldData.Id = WorldGeom.Id " +
-    @"WHERE Intersects(Geometry, MakePoint({0}, {1}));",
-    lng, lat);
+// Select elements containing the point, pre-filter with mbr-cache to optimize performance
+var query = FormattableString.Invariant(
+    $@"
+    SELECT WorldData.Id, AsGeoJSON(Geometry), Name, Region, Area, Pop from 
+        (SELECT * from WorldGeom 
+            WHERE ROWID IN 
+                (Select rowid FROM cache_WorldGeom_Geometry WHERE
+                    mbr = FilterMbrIntersects({lng}, {lat}, {lng}, {lat}))
+            AND Intersects(Geometry, MakePoint({lng}, {lat}))) as g                 
+        JOIN WorldData on WorldData.Id = g.Id 
+    ");
 ```
 
 From the result we build a GeoJSON that can be interpreted by leaflet. The result is a handler like this: http://176.95.37.29/SpatialTutorial/08-SpatialPickingHandler.ashx?lat=49&lng=8.4, the response can be testet at [GeoJson Lint](http://geojsonlint.com/).
