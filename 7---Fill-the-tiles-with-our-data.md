@@ -1,16 +1,18 @@
 Now we can build an sql string from our tile key to query all gemetries which are within the tile.
 ```C#
 // calc rect from tile key
-var queryWindow = TransformTools.TileToWgs(x, y, z);
+var qw = TransformTools.TileToWgs(x, y, z);
 
 // build the sql
-var query = string.Format(CultureInfo.InvariantCulture,
-    "SELECT Id, AsBinary(Geometry) FROM WorldGeom " +
-    "WHERE MBRIntersects(Geometry, BuildMbr({0}, {1}, {2}, {3}));",
-    queryWindow.Left, queryWindow.Bottom, queryWindow.Right, queryWindow.Top);
+var query = FormattableString.Invariant($@"
+    SELECT Id, AsBinary(Geometry) FROM WorldGeom 
+        WHERE ROWID IN 
+            (Select rowid FROM cache_WorldGeom_Geometry 
+                WHERE mbr = FilterMbrIntersects({qw.Left}, {qw.Bottom}, {qw.Right}, {qw.Top}))
+    ");
 
-using (var command = new SQLiteCommand(query, Global.cn))
-using (var reader = command.ExecuteReader())
+using (SQLiteCommand command = new SQLiteCommand(query, Global.cn))
+using (SQLiteDataReader reader = command.ExecuteReader())
 {
     while (reader.Read())
     {
