@@ -5,7 +5,7 @@ I'm using [Leaflet](http://leaflet.cloudmade.com/) as library for my interactive
 The initialization of an xMapServer-2 map using a tile provider:
 ```javascript
 L.tileLayer(
-    'https://s0{s}-xserver2-dev.cloud.ptvgroup.com/services/rest/XMap/tile/{z}/{x}/{y}' +
+    'https://s0{s}-xserver2-europe-test.cloud.ptvgroup.com/services/rest/XMap/tile/{z}/{x}/{y}' +
     '?storedProfile={profile}&xtok={token}', {
         profile: 'silkysand',
         token: window.token,
@@ -19,7 +19,7 @@ L.tileLayer(
 A variation uses two Leaflet layers to add the base-map. We'll use this to embed our own contend in-between later.
 ```javascript
 var background = L.tileLayer(
-    'https://s0{s}-xserver2-dev.cloud.ptvgroup.com/services/rest/XMap/tile/{z}/{x}/{y}' +
+    'https://s0{s}-xserver2-europe-test.cloud.ptvgroup.com/services/rest/XMap/tile/{z}/{x}/{y}' +
     '?storedProfile={profile}&layers=background,transport&xtok={token}', {
         profile: 'silkysand',
         token: window.token,
@@ -29,7 +29,7 @@ var background = L.tileLayer(
         pane: 'tilePane'
     });
 var foreground = L.tileLayer(
-    'https://s0{s}-xserver2-dev.cloud.ptvgroup.com/services/rest/XMap/tile/{z}/{x}/{y}' +
+    'https://s0{s}-xserver2-europe-test.cloud.ptvgroup.com/services/rest/XMap/tile/{z}/{x}/{y}' +
     '?storedProfile={profile}&layers=labels&xtok={token}', {
         profile: 'silkysand',
         token: window.token,
