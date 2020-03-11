@@ -6,7 +6,7 @@ To visualize the spatial data, we have to import it into our database. The de-fa
 
 So [i've written a little console application](https://github.com/ptv-logistics/SpatialTutorial/tree/master/ShapeImport) that reads the shape file and writes the data into SpatialLite. I'm using [SharpMap](https://sharpmap.codeplex.com/) as 3rd-party library here, because it can handle shape files. After the import i can directly work with the spatial database via ADO.NET, so i don't need SharpMap there. (ToDo: explain SpatialLite initialization). 
 
-[The code](https://github.com/ptv-logistics/SpatialTutorial/blob/master/ShapeImport/Program.cs) creates a db.sqlite database. Wenn can open it any SQLite tool and do qeries on the data.
+[The code](https://github.com/ptv-logistics/SpatialTutorial/blob/master/ShapeImport/Program.cs) creates a db.sqlite database. We can open it any SQLite tool and do qeries on the data.
 
 [[images/DistrictsInSql.png]]
 
