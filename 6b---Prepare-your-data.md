@@ -10,5 +10,5 @@ To visualize the spatial data, we have to import it into our database. The de-fa
 
 [[images/DistrictsInSql.png]]
 
-For our program we just [copy it to our web probject](https://github.com/ptv-logistics/SpatialTutorial/tree/master/App_Data).
+For our program we just [copy it to our web project](https://github.com/ptv-logistics/SpatialTutorial/tree/master/App_Data).
 
