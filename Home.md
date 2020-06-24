@@ -4,7 +4,7 @@ The tutorial shows how to build a web-based map application with JavaScript to v
 
 * [Demographic regions](http://176.95.37.29/agebs)
 * [Thematic regions with coverage calculation](http://176.95.37.29/coveragedemo/)
-* [Clickable dynamic road segements](http://176.95.37.29/DawnPerformanceTest/dynamicstreets.html)
+* [Clickable dynamic road segments](http://176.95.37.29/DawnPerformanceTest/dynamicstreets.html)
 
 The ambition for this tutorial
 
