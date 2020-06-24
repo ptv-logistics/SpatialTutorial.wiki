@@ -21,4 +21,4 @@ The ambition for this tutorial
 
 You can download the source code at the [repository page](https://github.com/ptv-logistics/SpatialTutorial). The samples use PTV xServer internet for tha basemap tiles. You can get a trial access [here](http://xserver.ptvgroup.com/en-uk/products/ptv-xserver-internet/test/). To build the tutorial, you need Microsoft Visual Studio or the free [Visual Studio Community](https://www.visualstudio.com/vs/community/).
 
-*Note:* There's also an early port of the code to ASP.NET Core https://github.com/oliverheilig/STCore
+*Note:* There's also a port of the code to ASP.NET Core / SkiaSharp https://github.com/oliverheilig/STCore
