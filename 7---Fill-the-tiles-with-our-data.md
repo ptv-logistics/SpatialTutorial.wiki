@@ -11,10 +11,10 @@ var query = FormattableString.Invariant($@"
                 WHERE mbr = FilterMbrIntersects({qw.Left}, {qw.Bottom}, {qw.Right}, {qw.Top}))
     ");
 
-using (SQLiteCommand command = new SQLiteCommand(query, Global.cn))
-using (SQLiteDataReader reader = command.ExecuteReader())
+using (var command = new SQLiteCommand(query, Global.cn))
+using (var reader = await command.ExecuteReaderAsync())
 {
-    while (reader.Read())
+    while (await reader.ReadAsync())
     {
         int id = reader.GetInt32(0);
         byte[] wkb = reader[1] as byte[];
