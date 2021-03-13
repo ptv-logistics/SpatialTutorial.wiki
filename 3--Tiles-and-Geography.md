@@ -26,7 +26,7 @@ with the functions
     public static Rect TileToWgs(uint x, uint y, uint z)
     public static Point WgsToTile(uint x, uint y, uint z, Point wgsPoint)
 
-The rendering handler calculates the wgs bounds and renders the lines with integral latitudes and longiudes that are within these bounds.
+The rendering handler calculates the wgs bounds and renders the lines with integral latitudes and longitudes that are within these bounds.
 
 https://github.com/ptv-logistics/SpatialTutorial/blob/master/03-TilesAndGeographyHandler.ashx.cs
 
