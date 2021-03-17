@@ -2,8 +2,8 @@
 
 The tutorial shows how to build a web-based map application with JavaScript to visualize, analyze and manipulate spatial data. Most tutorials on the web show how to work with a limited number of client-side push pins or the 50 US states polygons (which are at a large part just plain rectangles). This tutorial however explains how to work with large amount of complex spatial data, stored in a spatial-relational database. I am using SQL-Server Spatial and/or SpatialLite. The backend for the JavaScript frontend is implemented in ASP.NET. For the map/route/locate services i'm using PTV xServer internet. The result will be some interactive maps like these:
 
-* [Demographic regions](http://176.95.37.29/agebs)
 * [Thematic regions with coverage calculation](http://176.95.37.29/coveragedemo/)
+* [Demographic regions](http://176.95.37.29/agebs)
 * [Clickable dynamic road segments](http://176.95.37.29/DawnPerformanceTest/dynamicstreets.html)
 
 The ambition for this tutorial
