@@ -30,7 +30,7 @@ var query = FormattableString.Invariant(
     ");
 ```
 
-From the result we build a GeoJSON that can be interpreted by leaflet. The result is a handler like this: http://176.95.37.29/SpatialTutorial/08-SpatialPickingHandler.ashx?lat=49&lng=8.4, the response can be tested at [GeoJson Lint](http://geojsonlint.com/).
+From the result we build a GeoJSON that can be interpreted by leaflet. The result is a handler like this: https://spatialtutorial.azurewebsites.net/08-SpatialPickingHandler.ashx?lat=49&lng=8.4, the response can be tested at [GeoJson Lint](http://geojsonlint.com/).
 
 In Leaflet we can use this result to render the GeoJSON as polygon and display the properties in a popup.
 
