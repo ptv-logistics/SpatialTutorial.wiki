@@ -23,10 +23,10 @@ A symbol with size s can bleed s/2 pixel into a neighbouring tile
 
 Now the symbols are rendered correctly for critical tiles, like
 
-http://176.95.37.29/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=69&y=44&z=7  
+https://spatialtutorial.azurewebsites.net/04-TilesAndLabelsHandler.ashx?x=69&y=44&z=7  
 
 ![Symbols bleeding into tile](http://176.95.37.29/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=69&y=44&z=7  "Symbols bleeding into tile")
 
 and we get a jitter-free overlay layer. 
 
-http://176.95.37.29/SpatialTutorial/04-TilesAndLabels.html
+https://spatialtutorial.azurewebsites.net/04-TilesAndLabels.html
