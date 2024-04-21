@@ -43,4 +43,4 @@ L.layerGroup([background, foreground]).addTo(map)
 ```
 
 The result:
-http://176.95.37.29/SpatialTutorial/01-XMapLeaflet.html
+https://spatialtutorial.azurewebsites.net/01-XMapLeaflet.html
