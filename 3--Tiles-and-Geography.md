@@ -4,9 +4,9 @@ The projection used by today's web maps (and by the tiling system which is used 
 
 In this step we write a tile provider that renders all latitude and longitude lines that are contained within a tile.
 
-http://176.95.37.29/SpatialTutorial/03-TilesAndGeographyHandler.ashx?x=33&y=23&z=6
+https://spatialtutorial.azurewebsites.net/03-TilesAndGeographyHandler.ashx?x=33&y=23&z=6
 
-![Latitude Lines](http://176.95.37.29/SpatialTutorial/03-TilesAndGeographyHandler.ashx?x=33&y=23&z=6 "Latitude Lines")
+![Latitude Lines](https://spatialtutorial.azurewebsites.net/03-TilesAndGeographyHandler.ashx?x=33&y=23&z=6 "Latitude Lines")
 
 The typical tile rendering steps are as follows:
 * Get the latitude/longitude bounds for the tile key
