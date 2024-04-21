@@ -25,7 +25,7 @@ Now the symbols are rendered correctly for critical tiles, like
 
 https://spatialtutorial.azurewebsites.net/04-TilesAndLabelsHandler.ashx?x=69&y=44&z=7  
 
-![Symbols bleeding into tile](http://176.95.37.29/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=69&y=44&z=7  "Symbols bleeding into tile")
+![Symbols bleeding into tile](https://spatialtutorial.azurewebsites.net/04-TilesAndLabelsHandler.ashx?x=69&y=44&z=7  "Symbols bleeding into tile")
 
 and we get a jitter-free overlay layer. 
 
