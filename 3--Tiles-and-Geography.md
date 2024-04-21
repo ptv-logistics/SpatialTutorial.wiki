@@ -32,4 +32,4 @@ https://github.com/ptv-logistics/SpatialTutorial/blob/master/03-TilesAndGeograph
 
 The result is a map with the latitude/longitude grid
 
-http://176.95.37.29/SpatialTutorial/03-TilesAndGeography.html
+https://spatialtutorial.azurewebsites.net/03-TilesAndGeography.html
