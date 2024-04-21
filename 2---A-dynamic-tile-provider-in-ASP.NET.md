@@ -5,7 +5,7 @@ The basic technique to visualize our own data is to implement a "dynamic tile pr
 I'm using ASP.NET for my custom imagery service, but the same practice can also be applied to Java or JavaScript (via node). [Here](http://build-failed.blogspot.de/2014/01/generating-server-side-tile-maps-with.html) is a tutorial for node.
 
 Our first tile provider does nothing else but to render an image with the tile key as text, like 
-http://176.95.37.29/SpatialTutorial/02-DynamicTilesHandler.ashx?x=1&y=2&z=3. 
+https://spatialtutorial.azurewebsites.net/SpatialTutorial/02-DynamicTilesHandler.ashx?x=1&y=2&z=3. 
 
 ![Plain Tile](https://spatialtutorial.azurewebsites.net/SpatialTutorial/02-DynamicTilesHandler.ashx?x=1&y=2&z=3 "Plain Tile")
 
