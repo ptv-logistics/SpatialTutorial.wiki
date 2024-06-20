@@ -1,7 +1,7 @@
 Next, we render the value of the latitude and longitude as text at the center of the corresponding line.
 
 The result is an image like
-http://176.95.37.29/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=7
+https://spatialtutorial.azurewebsites.net/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=7
 
 ![Grid With Symbols](https://spatialtutorial.azurewebsites.net/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=7 "Grid With Symbols")
 
