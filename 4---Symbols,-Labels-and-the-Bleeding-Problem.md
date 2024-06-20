@@ -3,7 +3,7 @@ Next, we render the value of the latitude and longitude as text at the center of
 The result is an image like
 http://176.95.37.29/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=7
 
-![Grid With Symbols](http://176.95.37.29/SpatialTutorial/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=7 "Grid With Symbols")
+![Grid With Symbols](https://spatialtutorial.azurewebsites.net/04-TilesAndLabelsHandler.ashx?x=67&y=43&z=7 "Grid With Symbols")
 
 But this raises a problem when rendering objects where the extension of the rendered object exceeds the geometry. Objects which "bleed" into a neighbouring tile must also be rendered for the neighbouring tile. This  occurs typically for symbols or labels. It can also be an issue for line strokes with a size > 1 pixel.
 
