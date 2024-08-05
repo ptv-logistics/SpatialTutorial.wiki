@@ -4,6 +4,7 @@ The tutorial shows how to build a web-based map application with JavaScript to v
 
 * https://spatialtutorial.azurewebsites.net/08-SpatialPicking.html
 * https://sharpmapwidgets.azurewebsites.net/
+* https://coveragedemo.azurewebsites.net/
 
 The ambition for this tutorial
 
