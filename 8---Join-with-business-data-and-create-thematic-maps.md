@@ -1,5 +1,3 @@
-> The data from http://thematicmapping.org/downloads/world_borders.php is incomplete and has errors. Italy has a population of 5 mio!? Better get some professional data from DDS.
-
 Now we'd like to give our countries different colors, depending on the population densitiy. This type of visualization is called choropleth. For this purpose we join our geometry data with the data table and divide the population by the area of the country.
 
 ```C#
