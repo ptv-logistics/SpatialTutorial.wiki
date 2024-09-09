@@ -4,7 +4,7 @@ A good commercial resource for spatial data is [PTV Logistics](https://www.ptvlo
 
 To visualize the spatial data, we have to import it into our database. The de-facto standard for exchanging geographic data are Shape Files (.shp). First we have to find a way to import them into our database. It is also possible to work on shape files directly, see https://github.com/ptv-logistics/SharpMap.Widgets, but there are many advantages having the geo data right in our database.
 
-[This little console application](https://github.com/ptv-logistics/SpatialTutorial/tree/master/ShapeImport) reads the shape file and writes the data into SpatialLite. I'm using [SharpMap](https://sharpmap.codeplex.com/) as 3rd-party library here, because it can handle shape files. After the import i can directly work with the spatial database via ADO.NET, so i don't need SharpMap there.
+[This little console application](https://github.com/ptv-logistics/SpatialTutorial/tree/master/ShapeImport) reads the shape file and writes the data into SpatialLite. I'm using [SharpMap](https://github.com/SharpMap/SharpMap) as 3rd-party library here, because it can handle shape files. After the import i can directly work with the spatial database via ADO.NET, so i don't need SharpMap there.
 
 [The code](https://github.com/ptv-logistics/SpatialTutorial/blob/master/ShapeImport/Program.cs) creates a db.sqlite database. We can open it with any SQLite tool and make queries on the data.
 
